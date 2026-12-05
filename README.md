@@ -154,15 +154,17 @@ and CLAUDE.md files. This cut the fixed input per call from 32,747 to 872 tokens
 
 Measured on the fictional Nexora policies with the question sets in `evaluation/`.
 
-The main test is **held-out set 2**: 144 questions (120 answerable, 24 out of scope) written by
+The main tests are **held-out set 2** and **held-out set 3**. Held-out set 2: 144 questions (120 answerable, 24 out of scope) written by
 an agent that saw only the policy documents. Its analysis was written down before the questions
 existed ([plan](evaluation/E2_PLAN.md)), and questions, plan and code were frozen before any run.
+Held-out set 3 (120 answerable questions, retrieval only) tests one hypothesis about rank fusion;
+its [plan](evaluation/E3_PLAN.md) was pushed to this repository before the questions were written.
 
 | Question asked of the system | Result on held-out set 2 |
 |---|---|
 | Does a passage that holds the answer reach the model? Dense retrieval vs. three-way rank fusion at its default constant of 60 (120 questions, top 4) | **87.5%** [80.4, 92.3] vs. **74.2%** [65.7, 81.2]; exact McNemar p = 0.007 |
 | Same, final retriever (dense + BM25's best passage) | 90.8% [84.3, 94.8] |
-| End-to-end answer accuracy, final configuration | **81.9%** [74.9, 87.4]; 81.2% to 83.3% over three runs |
+| End-to-end answer accuracy, final configuration | **81.9%** [74.9, 87.4]; 81.3% to 83.3% over three runs |
 | Same, first design (rank fusion) | 70.8% [62.9, 77.6] |
 | Same, whole corpus in the prompt and no retrieval | 89.6% [83.5, 93.6], at 4.0 times the input tokens |
 | With an answer passage in its context, did the model answer? | Always: 488 of 488 calls over five runs, 487 scored correct |
@@ -172,16 +174,18 @@ existed ([plan](evaluation/E2_PLAN.md)), and questions, plan and code were froze
 
 What the test located:
 
-- **Rank fusion at its default constant cost recall.** A grid run afterwards on the same
-  questions points at the constant and not at fusion: with a constant of 1 the same three-way
-  fusion reached 86.7% (104/120), against 74.2% at 60 and 87.5% for dense retrieval. That
-  finding is post-hoc. A test of it on new questions was specified before those questions
-  existed: [`evaluation/E3_PLAN.md`](evaluation/E3_PLAN.md).
-- **The model was not the weak point.** Every error on an answerable question arose before the
-  model: in retrieval, or in the rule-based router and the greeting rule (10 of 120 questions).
+- **Rank fusion lost because of its default constant, on this corpus.** With 32 passages a
+  constant of 60 makes the fused score nearly an average of ranks. On held-out set 3, tested as
+  planned, three-way fusion with a constant of 1 put the answer passage in the top 4 for
+  **89.2%** (107/120) against **75.8%** (91/120) at 60 (sign-flip test over answer passages
+  p = 0.024; 20 vs 4 questions, McNemar p = 0.002). Dense retrieval alone reached 92.5%; it
+  stayed ahead of the tuned fusion by 3.3 points, interval [-2.7, 9.3], so a tie is not claimed.
+- **No error came from a question whose answer passage reached the model.** The 26 errors of the
+  test run arose in the router and the greeting rule (12), in retrieval (11), and in 3
+  out-of-scope questions that the model answered instead of handing to HR.
 - **At this corpus size retrieval is optional.** The policies are 2,623 words; sending all of
-  them was 7.6 points more accurate than the best retriever. Retrieval starts to matter when the
-  documents no longer fit the prompt or the budget.
+  them was 7.6 points more accurate than the final configuration, at 4 times the input tokens.
+  Retrieval starts to matter when the documents no longer fit the prompt or the budget.
 
 **Which version was tested.** Every number above was produced by the version tagged
 [`e2-evaluated`](../../tree/e2-evaluated), frozen before the test. One thing was changed
@@ -190,13 +194,15 @@ date?") used to receive only the welcome text and is now answered like any other
 re-run of the same 144 questions with that change answered 124 (86.1%); the six questions that
 had been taken for greetings were handled correctly and nothing else changed. That re-run is a
 check of the fix, not a test result, because the fix was made with these questions in view.
+Held-out set 3 was run once on the version tagged [`e3-evaluated`](../../tree/e3-evaluated), whose
+retrieval code is the same as `e2-evaluated`.
 
 The first held-out set (48 questions) had shown the same retrieval difference, 88.9% against
 75.0%, on too few questions to test it. The task check shows that the tasks can be completed,
 not how easy they are for people; a user study with the System Usability Scale is prepared at
 `/survey` and has not been run.
 
-![Answer passage in the model's context on the two held-out sets](docs/screenshots/retrieval_heldout.png)
+![Answer passage in context on held-out sets 2 and 3, with passage-cluster intervals](docs/screenshots/retrieval_heldout.png)
 
 ## 🧪 Testing
 
@@ -210,6 +216,8 @@ python evaluate.py --dataset evaluation/heldout2_questions.csv --run-label run1
 python scripts/heldout2_analysis.py         # retrieval tests on held-out set 2 (no language model)
 python scripts/heldout2_posthoc.py          # compares a run made after the greeting fix with the test run
 python scripts/heldout2_followup.py         # post-hoc: cluster-level tests, RRF constant grid, wording of the sets
+python scripts/heldout3_analysis.py         # the third held-out test, as planned in evaluation/E3_PLAN.md
+python scripts/heldout3_posthoc.py          # post-hoc description of that test (per document, wording, re-asked facts)
 python evaluate.py --retriever dense        # baseline | tfidf | bm25 | dense | dense_lex | hybrid
 python evaluate.py --router                 # action-router accuracy
 ```
@@ -300,13 +308,14 @@ If you use the code, the question sets or the results, please cite the paper. Gi
 
 What can be reused on its own:
 
-- **282 labelled questions** in four sets (`evaluation/`), each with its source document and
-  keywords, 192 of them written by agents that saw only the policy documents.
+- **402 labelled questions** in five sets (`evaluation/`), each with its source document and
+  keywords, 312 of them written by agents that saw only the policy documents.
 - **The measure**: whether a passage that contains the answer is among the passages the model
   receives (AiC@k), and the cross-table of that against what the model did
   (`scripts/heldout2_analysis.py`).
-- **The analysis plan** for the second held-out set, written before its questions existed
-  (`evaluation/E2_PLAN.md`), with the hashes of the frozen files.
+- **The analysis plans** of the second and third held-out tests, written before their
+  questions existed (`evaluation/E2_PLAN.md`, `evaluation/E3_PLAN.md`); the repository
+  history shows each plan before its question file.
 
 **Author:** Muhammad Zahid · **Co-authors:** Muhammad Kaif, Muhammad Fahad, Maryam<br>
 Department of Computer Science, Dawood University of Engineering & Technology.

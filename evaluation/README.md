@@ -53,6 +53,10 @@ to put a keyword in the question. The sets therefore test questions worded diffe
   `d70b854ee92cbbcb2ba762531944780c41bb1adf9e2ac45fe6efa659c2b0ebf2`; of `scripts/heldout3_analysis.py`:
   `ec1fa462c260009c9d1fa5d0463582cb1ff18814a06e6649c52a86cc33a364c1`.
 - The writer was told not to have any model answer its questions, and did not.
+- Run once, at commit `9528b4e` (clean working tree), after the freeze had been pushed. Result: the hypothesis is
+  supported by the plan's rule (107 vs 91 of 120; sign-flip test over answer passages p = 0.024). All secondary
+  results are in `results/heldout3_analysis.json`; a post-hoc description (per document, wording, questions that
+  re-ask a fact of an earlier set: 108 of 120) is in `results/heldout3_posthoc.json`.
 
 ## Checking and reproducing
 
