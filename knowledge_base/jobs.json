@@ -1,0 +1,77 @@
+[
+  {
+    "id": "JOB-101",
+    "title": "Senior Full-Stack Python Engineer",
+    "department": "Engineering",
+    "location": "Lahore (Hybrid)",
+    "type": "Full-Time",
+    "deadline": "2026-12-15",
+    "requirements": [
+      "4+ years experience with Python, FastAPI or Django",
+      "Proficiency in modern JavaScript/TypeScript and frontend frameworks (React, Vue, or modern vanilla JS)",
+      "Strong understanding of REST APIs, database design (PostgreSQL/SQLite), and caching",
+      "Experience with Docker and CI/CD pipelines"
+    ],
+    "description": "Architect, scale, and maintain our enterprise backend systems and interactive web applications."
+  },
+  {
+    "id": "JOB-102",
+    "title": "Machine Learning / AI Specialist",
+    "department": "AI & Research",
+    "location": "Lahore (Hybrid / Remote)",
+    "type": "Full-Time",
+    "deadline": "2026-12-20",
+    "requirements": [
+      "3+ years experience developing NLP, RAG architectures, and LLM applications",
+      "Solid knowledge of scikit-learn, PyTorch, and Google GenAI / Gemini APIs",
+      "Familiarity with vector embeddings, similarity search, and prompt optimization",
+      "BS or MS in Computer Science, Data Science, or related field"
+    ],
+    "description": "Develop and optimize our retrieval-augmented generation pipelines, conversational AI assistants, and enterprise semantic search engines."
+  },
+  {
+    "id": "JOB-103",
+    "title": "Technical Talent Acquisition Specialist",
+    "department": "Human Resources",
+    "location": "Lahore (On-site)",
+    "type": "Full-Time",
+    "deadline": "2026-11-30",
+    "requirements": [
+      "2+ years experience in technical recruitment and IT hiring",
+      "Proven ability to manage end-to-end recruitment pipelines and conduct initial HR screening",
+      "Excellent verbal and written communication skills",
+      "Experience with modern Applicant Tracking Systems (ATS)"
+    ],
+    "description": "Lead full-cycle recruitment for software engineering, product, and AI teams across Nexora Technologies."
+  },
+  {
+    "id": "JOB-104",
+    "title": "Product UI/UX Designer",
+    "department": "Product Design",
+    "location": "Remote",
+    "type": "Full-Time",
+    "deadline": "2026-12-10",
+    "requirements": [
+      "3+ years product design experience with mobile and responsive web applications",
+      "Mastery of Figma, design systems, and rapid interactive prototyping",
+      "Demonstrated ability to translate complex user workflows into clean, accessible interfaces",
+      "Strong portfolio demonstrating user-centered design processes"
+    ],
+    "description": "Design intuitive, delightful user experiences and design systems for Nexora's customer-facing and employee-facing tools."
+  },
+  {
+    "id": "JOB-105",
+    "title": "DevOps & Cloud Infrastructure Engineer",
+    "department": "Infrastructure & IT",
+    "location": "Lahore (Hybrid)",
+    "type": "Full-Time",
+    "deadline": "2026-12-05",
+    "requirements": [
+      "3+ years experience in cloud operations (AWS or GCP)",
+      "Hands-on experience with Kubernetes, Terraform, and Linux administration",
+      "Familiarity with automated testing, infrastructure monitoring, and security compliance",
+      "Demonstrated problem-solving skills in high-availability distributed environments"
+    ],
+    "description": "Maintain cloud reliability, automate continuous deployment workflows, and ensure robust security standards across our cloud footprint."
+  }
+]

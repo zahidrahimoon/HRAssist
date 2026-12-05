@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HRAssist — Usability Survey</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script>
+    (function () { var t = null; try { t = localStorage.getItem("hrassist-theme"); } catch (e) {}
+      document.documentElement.dataset.theme = t === "light" ? "light" : "dark"; })();
+  </script>
+  <style>
+    body { overflow: auto; height: auto; }
+    .survey { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+    .sv-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; font-weight: 600; }
+    .sv-brand svg { width: 26px; height: 26px; }
+    .survey h1 { font-size: 28px; font-weight: 500; letter-spacing: -.02em; margin: 0 0 8px; }
+    .survey p.lead { color: var(--muted); margin: 0 0 24px; line-height: 1.65; }
+    .sv-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+               padding: 20px 22px; margin-bottom: 16px; }
+    .sv-card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--faint); margin: 0 0 12px; font-weight: 600; }
+    .tasks { padding-left: 20px; margin: 0; }
+    .tasks li { margin: 8px 0; line-height: 1.55; }
+    .item { padding: 14px 0; border-top: 1px solid var(--border); }
+    .item:first-of-type { border-top: none; }
+    .item .q { font-weight: 500; margin-bottom: 10px; }
+    .scale { display: grid; grid-template-columns: auto repeat(5, 1fr) auto; gap: 6px; align-items: center; font-size: 12.5px; color: var(--faint); }
+    .scale label { display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; color: var(--text); font-weight: 500; }
+    .scale input, .item input[type="radio"], .item input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); }
+    select, textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--border-strong);
+                       border-radius: var(--radius-sm); background: var(--surface); color: var(--text); }
+    select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
+    textarea { min-height: 84px; resize: vertical; }
+    button.submit { background: var(--accent); color: var(--accent-text); border: none; border-radius: 999px;
+                    padding: 11px 28px; font: inherit; font-weight: 600; cursor: pointer; margin-top: 10px; }
+    button.submit:hover { background: var(--accent-hover); }
+    button.submit:disabled { opacity: .5; cursor: default; }
+    .note { margin-top: 14px; font-weight: 500; }
+    .note.error { color: var(--danger); }
+    .note.ok { color: var(--ok); }
+    @media (max-width: 480px) {
+      .survey { padding: 24px 16px 56px; }
+      .scale { grid-template-columns: repeat(5, 1fr); }
+      .scale .end { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="survey">
+    <div class="sv-brand"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2"/><circle class="dot" cx="19" cy="5.5" r="2.2"/></svg>HRAssist</div>
+    <h1>HRAssist usability survey</h1>
+    <p class="lead">Thank you for testing HRAssist. Please complete the six tasks below in the
+      <a href="/" target="_blank">chatbot</a>, then answer the ten questions. It takes about 5 minutes
+      and is anonymous.</p>
+
+    <section class="sv-card">
+      <h2>Step 1 — Tasks</h2>
+      <p class="lead" style="margin-bottom:.4rem">Open the <a href="/" target="_blank">chatbot</a> in another tab.
+        Switch profile from the bottom of the left sidebar when a task says so. Use the chat however you like.</p>
+      <ol class="tasks" id="task-list"></ol>
+    </section>
+
+    <form id="sus-form" class="sv-card" novalidate>
+      <h2>Step 2 — How did the tasks go?</h2>
+      <div id="task-results"></div>
+
+      <h2 style="margin-top:1.2rem">Step 3 — Questionnaire</h2>
+      <p class="lead" style="margin-bottom:.5rem">1 = Strongly disagree, 5 = Strongly agree</p>
+      <div id="items"></div>
+
+      <div class="item">
+        <div class="q">Participant code (given to you by the study team)</div>
+        <select id="code" required>
+          <option value="">Choose…</option>
+          <option>P1</option><option>P2</option><option>P3</option><option>P4</option><option>P5</option>
+          <option>P6</option><option>P7</option><option>P8</option><option>P9</option><option>P10</option>
+        </select>
+      </div>
+      <div class="item">
+        <label style="display:flex;gap:.6rem;align-items:flex-start;cursor:pointer">
+          <input type="checkbox" id="consent" style="margin-top:.3rem">
+          <span>I am <strong>not</strong> one of the authors of HRAssist, and I agree that my anonymous answers
+            may be used in a class research report.</span>
+        </label>
+      </div>
+      <div class="item">
+        <div class="q">Any comments? (optional)</div>
+        <textarea id="comment" maxlength="1000"></textarea>
+      </div>
+
+      <button type="submit" class="submit">Submit</button>
+      <div id="msg" class="note" role="status"></div>
+    </form>
+  </main>
+
+  <script>
+    // The standard 10 SUS statements (Brooke, 1996), with "system" replaced by "HRAssist".
+    const ITEMS = [
+      "I think that I would like to use HRAssist frequently.",
+      "I found HRAssist unnecessarily complex.",
+      "I thought HRAssist was easy to use.",
+      "I think that I would need the support of a technical person to be able to use HRAssist.",
+      "I found the various functions in HRAssist were well integrated.",
+      "I thought there was too much inconsistency in HRAssist.",
+      "I would imagine that most people would learn to use HRAssist very quickly.",
+      "I found HRAssist very cumbersome to use.",
+      "I felt very confident using HRAssist.",
+      "I needed to learn a lot of things before I could get going with HRAssist."
+    ];
+
+    // Tasks cover the main functions; each is done once and rated below.
+    const TASKS = [
+      ["Policy question", "As any profile, find out how many days per week employees can work remotely."],
+      ["Leave balance", "As Muhammad Zahid (employee), find out how many annual leave days you have left."],
+      ["Leave request", "As Zahid, request 2 days of annual leave next month and send the request."],
+      ["Pay", "As Zahid, find out why this month's pay is different from last month."],
+      ["Talk to HR", "Ask something the HR policies don't cover, then send it to HR as a case."],
+      ["Application status", "As Muhammad Kaif (applicant), find the current stage of your job application."],
+    ];
+    const taskList = document.getElementById("task-list");
+    const taskResults = document.getElementById("task-results");
+    TASKS.forEach(([title, text], i) => {
+      const li = document.createElement("li");
+      const strong = document.createElement("strong");
+      strong.textContent = title + ": ";
+      li.append(strong, text);
+      taskList.appendChild(li);
+      const div = document.createElement("div");
+      div.className = "item";
+      const q = document.createElement("div");
+      q.className = "q";
+      q.textContent = `${i + 1}. ${title}`;
+      const opts = document.createElement("div");
+      opts.style.cssText = "display:flex;flex-wrap:wrap;gap:1rem";
+      [["done", "Completed"], ["difficult", "Completed with difficulty"], ["failed", "Not completed"]].forEach(([v, l]) => {
+        const lab = document.createElement("label");
+        lab.style.cssText = "display:flex;gap:.4rem;align-items:center;cursor:pointer";
+        lab.innerHTML = `<input type="radio" name="t${i}" value="${v}">`;
+        lab.append(l);
+        opts.appendChild(lab);
+      });
+      div.append(q, opts);
+      taskResults.appendChild(div);
+    });
+
+    const container = document.getElementById("items");
+    ITEMS.forEach((text, i) => {
+      const div = document.createElement("div");
+      div.className = "item";
+      const q = document.createElement("div");
+      q.className = "q";
+      q.textContent = `${i + 1}. ${text}`;
+      const scale = document.createElement("div");
+      scale.className = "scale";
+      scale.innerHTML = '<span class="end">Disagree</span>' +
+        [1, 2, 3, 4, 5].map(v =>
+          `<label><input type="radio" name="q${i}" value="${v}" required>${v}</label>`).join("") +
+        '<span class="end">Agree</span>';
+      div.append(q, scale);
+      container.appendChild(div);
+    });
+
+    const form = document.getElementById("sus-form");
+    const msg = document.getElementById("msg");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const answers = ITEMS.map((_, i) => {
+        const checked = form.querySelector(`input[name="q${i}"]:checked`);
+        return checked ? Number(checked.value) : null;
+      });
+      const tasks = TASKS.map((_, i) => {
+        const checked = form.querySelector(`input[name="t${i}"]:checked`);
+        return checked ? checked.value : null;
+      });
+      const fail = (text) => { msg.className = "note error"; msg.textContent = text; };
+      const missingTask = tasks.findIndex(t => t === null);
+      if (missingTask !== -1) return fail(`Please rate task ${missingTask + 1}.`);
+      const missing = answers.findIndex(a => a === null);
+      if (missing !== -1) return fail(`Please answer question ${missing + 1}.`);
+      if (!document.getElementById("code").value) return fail("Please choose your participant code.");
+      if (!document.getElementById("consent").checked) return fail("Please confirm the consent statement.");
+      const btn = form.querySelector("button");
+      btn.disabled = true;
+      try {
+        const res = await fetch("/api/sus", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            answers,
+            participant_code: document.getElementById("code").value,
+            tasks,
+            consent: true,
+            comment: document.getElementById("comment").value
+          })
+        });
+        if (res.status === 409) { btn.disabled = false; return fail("This participant code has already submitted."); }
+        if (!res.ok) throw new Error(await res.text());
+        msg.className = "note ok";
+        msg.textContent = "Thank you! Your response has been recorded.";
+        form.querySelectorAll("input, select, textarea").forEach(el => el.disabled = true);
+      } catch (err) {
+        btn.disabled = false;
+        msg.className = "note error";
+        msg.textContent = "Could not submit, please try again.";
+      }
+    });
+  </script>
+</body>
+</html>

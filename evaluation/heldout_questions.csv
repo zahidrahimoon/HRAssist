@@ -1,0 +1,49 @@
+question,expected_source_file,expected_keywords,category
+How many vacation days do I get each year?,leave_policy.md,20,Leave
+How many unused holiday days can I roll over into next year?,leave_policy.md,5;March 31,Leave
+Do I need a sick note if I'm out for a day or two?,leave_policy.md,2 consecutive,Leave
+my wife is having a baby - how much time off do I get as the dad?,leave_policy.md,10 days,Leave
+By what time must I tell my boss if I wake up ill?,leave_policy.md,9:30 AM,Leave
+Someone close to me died. How many days off can I take?,leave_policy.md,5 consecutive,Leave
+What day does my paycheck land in my bank account?,benefits_payroll.md,28th,Benefits
+Does the company pay for new glasses?,benefits_payroll.md,$500,Benefits
+How much money do I get each year for courses and certifications?,benefits_payroll.md,"$1,500",Benefits
+What's the monthly reimbursement for my fitness club membership?,benefits_payroll.md,$60,Benefits
+What percentage range can my yearly bonus fall in?,benefits_payroll.md,5%;25%,Benefits
+Up to what age are my kids covered on the health plan?,benefits_payroll.md,25,Benefits
+How many roles can I go for at the same time?,job_applications.md,2 open positions,Job applications
+How long can my resume be?,job_applications.md,2 pages,Job applications
+How long until I hear back after I send in my application?,job_applications.md,10 working days,Job applications
+Where can I look up how my application is going?,job_applications.md,careers.nexora.example/status,Job applications
+I'm in a wheelchair - who should I contact before my interview?,job_applications.md,accessibility@nexora.example,Job applications
+Do I have to write a motivation letter when applying?,job_applications.md,optional,Job applications
+What time should I turn up on my first day?,onboarding.md,9:00 AM,Onboarding
+How long is the trial period for new people?,onboarding.md,3-month,Onboarding
+Which computer will I be given when I start?,onboarding.md,MacBook Pro;ThinkPad,Onboarding
+What paperwork do I need to send in before I join?,onboarding.md,CNIC;NDA,Onboarding
+what training do I have to finish in my first week,onboarding.md,Data Privacy;Cybersecurity,Onboarding
+Will someone show me around when I'm new?,onboarding.md,Buddy,Onboarding
+How many interview rounds are there?,recruitment_process.md,3-stage,Recruitment
+How long is the first phone chat with HR?,recruitment_process.md,30 minutes,Recruitment
+Once I get a job offer how many days do I have to say yes?,recruitment_process.md,5 business days,Recruitment
+Will you contact my old employers about me?,recruitment_process.md,employment history,Recruitment
+Who interviews me in the final round?,recruitment_process.md,Department Directors,Recruitment
+Who has to sign off before a new vacancy gets advertised?,recruitment_process.md,Finance Director,Recruitment
+What time does the working day start and finish?,workplace_policies.md,9:00 AM;5:30 PM,Workplace policies
+How many days a week can I work from home?,workplace_policies.md,2 days,Workplace policies
+Are jeans okay at the office?,workplace_policies.md,Fridays,Workplace policies
+Can I take on side gigs outside my job?,workplace_policies.md,compete,Workplace policies
+Where do I report a coworker who keeps bullying me?,workplace_policies.md,ethics@nexora.example,Workplace policies
+How quickly do they look into a complaint once I file it?,workplace_policies.md,5 business days,Workplace policies
+How much notice do I have to give if I want to resign?,out_of_scope.md,,Out-of-scope
+Do I get paid extra for working overtime?,out_of_scope.md,,Out-of-scope
+Does the company offer a pension or retirement plan?,out_of_scope.md,,Out-of-scope
+What severance would I get if I'm laid off?,out_of_scope.md,,Out-of-scope
+Can I take a sabbatical to travel for six months?,out_of_scope.md,,Out-of-scope
+Is there free parking for employees at the office?,out_of_scope.md,,Out-of-scope
+What is the capital of Australia?,out_of_scope.md,,Out-of-scope
+Tell me a joke about cats,out_of_scope.md,,Out-of-scope
+Write a Python function to reverse a string,out_of_scope.md,,Out-of-scope
+What's the weather going to be like tomorrow?,out_of_scope.md,,Out-of-scope
+Who won the last football world cup?,out_of_scope.md,,Out-of-scope
+hey how are you doing today,out_of_scope.md,,Out-of-scope

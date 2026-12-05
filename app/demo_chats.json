@@ -1,0 +1,945 @@
+{
+ "E001": [
+  [
+   {
+    "user": "How many annual leave days do I get?",
+    "bot": "Full-time permanent employees get **20 days of paid annual leave per calendar year** [1].\n\n- Leave accrues pro-rata at **1.67 days per completed month** of service [1].\n- You can carry over a maximum of **5 unused days** into the next calendar year, and these must be used by **March 31st**, or they lapse [1].\n- Submit requests at least **7 days** in advance via the HR portal. For leave longer than 5 consecutive working days, you need **14 days'** notice and supervisor sign-off [1].\n\nThe policy passages don't say how entitlement works for part-time or non-permanent staff.",
+    "intent": "leave",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "6. Public Holidays and Compensatory Offs",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies observes 10 official public holidays annually as declared in the company's yearly holiday schedule. If an employee is officially requested by executive management to work on a recognized public holiday, they are awarded a compensatory off day (comp-off) to be utilized within 60 days."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   },
+   {
+    "user": "Can I carry over the unused ones?",
+    "bot": "Yes, you can carry over some unused annual leave. Here's how it works:\n\n- You can carry over a **maximum of 5 unused annual leave days** into the next calendar year [1].\n- Carried-over days must be used within the first quarter, **by March 31st**, after which they lapse [1].\n\nAny unused days beyond those 5 aren't covered for carry-over in the policy passages, so I can't say what happens to them.",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "benefits_payroll.md",
+      "heading": "5. Employee Wellness and Meal Allowances",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "- **Wellness Gym Stipend**: Nexora provides a $60 monthly gym or sports club reimbursement to encourage active health.\n- **Office Amenities**: In-office employees enjoy complimentary gourmet lunch, fresh fruit baskets, healthy snacks, and barista-grade coffee throughout the workday."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "6. Public Holidays and Compensatory Offs",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies observes 10 official public holidays annually as declared in the company's yearly holiday schedule. If an employee is officially requested by executive management to work on a recognized public holiday, they are awarded a compensatory off day (comp-off) to be utilized within 60 days."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "What is the remote work policy?",
+    "bot": "Nexora supports a flexible hybrid workplace. Here's what the policy says:\n\n- **Eligibility**: Employees who have completed the mandatory 3-month probation period can work remotely up to 2 days per week. [1]\n- **Scheduling**: Remote days must be agreed with your departmental manager at the start of each month, so the team has enough in-office presence. [1]\n- **IT and security requirements**:\n  - Use a company-issued laptop. [1]\n  - Connect through the secure Nexora Virtual Private Network (VPN). [1]\n  - Maintain a stable, high-speed internet connection. [1]\n\nAlso, all employees are expected to be available and online during core hours of 10:00 AM to 4:00 PM. [4] The policy does not say whether this applies differently on remote days.",
+    "intent": "policy",
+    "sources": [
+     {
+      "file": "workplace_policies.md",
+      "heading": "2. Remote Work and Hybrid Arrangement Policy",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora supports a flexible hybrid workplace culture:\n- **Eligibility**: Employees who have successfully completed their mandatory 3-month probation period are eligible to work remotely up to 2 days per week.\n- **Scheduling**: Remote work days must be agreed upon with the departmental manager at the start of each month to ensure adequate in-office team presence.\n- **IT and Security Requirements**: When working remotely, employees must use company-issued laptops, connect through the secure Nexora Virtual Private Network (VPN), and maintain a stable, high-speed internet connection."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "1. Overview and Scope",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies believes in maintaining a healthy work-life balance for all permanent, contractual, and probationary employees. This policy outlines the types of leave available, eligibility criteria, entitlement days, and formal application processes. All leave requests must be logged through the Nexora HR Portal (hrms.nexora.example)."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "1. Standard Working Hours and Attendance",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora Technologies maintains standard operating hours from 9:00 AM to 5:30 PM, Monday through Friday, comprising an 8.5-hour workday including a 1-hour lunch break (typically between 1:00 PM and 2:00 PM).\n- **Core Hours**: All employees are expected to be available and online between core collaboration hours of 10:00 AM and 4:00 PM.\n- **Attendance Logging**: Employees must check in and check out using the electronic badge system or the digital biometric attendance dashboard on the company intranet. Punctuality is strictly monitored, and repeated tardiness without prior managerial consent may lead to performance reviews."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   },
+   {
+    "user": "Do I need my manager's approval for that?",
+    "bot": "Yes, your manager has to agree to your remote days.\n\n- Remote work days must be agreed with your departmental manager at the start of each month, so the team keeps enough in-office presence. [1]\n- You must also have completed your 3-month probation, and remote work is capped at 2 days per week. [1]\n- The policy doesn't say whether the agreement needs a formal form or system request, or what happens if your manager and you disagree on days.\n\n**Correction:** My earlier message mentioned core hours of 10:00 AM to 4:00 PM, citing [4]. That isn't in the policy passages, so please disregard it.",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "workplace_policies.md",
+      "heading": "2. Remote Work and Hybrid Arrangement Policy",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora supports a flexible hybrid workplace culture:\n- **Eligibility**: Employees who have successfully completed their mandatory 3-month probation period are eligible to work remotely up to 2 days per week.\n- **Scheduling**: Remote work days must be agreed upon with the departmental manager at the start of each month to ensure adequate in-office team presence.\n- **IT and Security Requirements**: When working remotely, employees must use company-issued laptops, connect through the secure Nexora Virtual Private Network (VPN), and maintain a stable, high-speed internet connection."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "2. Pre-Arrival and Essential Documents Submission",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "Before their official first day, new team members must upload certified copies of the following documents to the Nexora Onboarding Portal (welcome.nexora.example):\n- Government-issued National Identity Card (CNIC) or Passport.\n- Signed Employee Contract and Non-Disclosure Agreement (NDA).\n- Bank account details and official routing letter for monthly salary payroll processing.\n- Two recent passport-size color photographs.\n- Educational degrees and official experience clearance letters from previous employers."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "3. Day One Schedule and Welcome Kit",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Arrival Time**: New hires report to the main office reception or log in to the virtual welcome room at 9:00 AM on their start date.\n- **Orientation Session**: The HR People Operations team conducts an introductory session covering Nexora culture, company history, executive leadership, health safety protocols, and employee policies.\n- **IT Setup and Asset Allocation**: The Nexora IT Helpdesk issues a standardized company laptop (MacBook Pro or ThinkPad), enterprise security access badges, encrypted company email login, Slack workspace invite, and Google Workspace credentials.\n- **Buddy Assignment**: Every new employee is paired with an experienced peer \"Buddy\" from their department to answer day-to-day questions and assist with lunch navigation and team introductions."
+     }
+    ],
+    "grounded": false,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "When do I need a medical certificate for sick leave?",
+    "bot": "You need a medical certificate when your sick leave absence is **more than 2 consecutive days**. [1]\n\n- The certificate must be signed by a licensed physician. [1]\n- Upload the medical slip to the HR portal within 48 hours of returning to work. [1]\n- For any unplanned absence, inform your direct manager and HR by email or Slack by 9:30 AM on the day of absence. [1]\n\nHope you feel better soon!",
+    "intent": "leave",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "3. Sick Leave and Medical Guidelines",
+      "title": "Employee Leave Policy",
+      "text": "Employees receive 10 days of fully paid sick leave each calendar year to recover from illness or injury.\n- **Medical Certificate Requirement**: A signed medical certificate from a licensed physician is mandatory for any sick leave absence exceeding 2 consecutive days. The medical slip must be uploaded to the HR portal within 48 hours of returning to work.\n- **Unplanned Absence Notification**: Employees must inform their direct manager and the HR department via email or Slack by 9:30 AM on the day of absence."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "4. Parental Leave Entitlements",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies actively supports growing families through competitive maternity and paternity leave schemes:\n- **Maternity Leave**: Female employees are entitled to 90 consecutive days of fully paid maternity leave. Maternity leave may commence up to 4 weeks prior to the expected delivery date upon providing a physician's note.\n- **Paternity Leave**: Male employees are entitled to 10 days of fully paid paternity leave following the birth or legal adoption of a child. Paternity leave must be taken within the first 6 months of the child's arrival.\n- **Parental Extension**: Employees may request up to an additional 30 days of unpaid parental leave, subject to departmental approval."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How many leave days do I have left?",
+    "bot": "You have **14** annual, **7** sick and **3** casual leave days available for 2026. 2 requests are waiting for approval.",
+    "intent": "action:leave_balance",
+    "sources": [],
+    "grounded": null,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "What is the dress code on Fridays?",
+    "bot": "Fridays are casual dress days at Nexora [1].\n\n- **Permitted:** clean jeans, t-shirts without offensive slogans or graphics, and clean sneakers [1].\n- **Exception:** if you're hosting or visiting external clients or partners, professional business attire (a formal suit or formal corporate wear) is strictly required, even on Fridays [1].\n\nMonday to Thursday follows a business casual dress code instead [1].",
+    "intent": "policy",
+    "sources": [
+     {
+      "file": "workplace_policies.md",
+      "heading": "3. Workplace Dress Code",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora maintains a business casual dress code from Monday through Thursday, and casual dress on Fridays:\n- **Business Casual (Monday–Thursday)**: Collared shirts, polo shirts, tailored trousers, chinos, knee-length skirts or dresses, and neat footwear.\n- **Casual Fridays**: Clean jeans, t-shirts without offensive slogans or graphics, and clean sneakers are permitted.\n- **Client Meetings**: Professional business attire (formal suit or formal corporate wear) is strictly required when hosting or visiting external clients and partners."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "1. Standard Working Hours and Attendance",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora Technologies maintains standard operating hours from 9:00 AM to 5:30 PM, Monday through Friday, comprising an 8.5-hour workday including a 1-hour lunch break (typically between 1:00 PM and 2:00 PM).\n- **Core Hours**: All employees are expected to be available and online between core collaboration hours of 10:00 AM and 4:00 PM.\n- **Attendance Logging**: Employees must check in and check out using the electronic badge system or the digital biometric attendance dashboard on the company intranet. Punctuality is strictly monitored, and repeated tardiness without prior managerial consent may lead to performance reviews."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "My wife is expecting a baby. How much paternity leave do I get?",
+    "bot": "Congratulations! 🎉 Here's what the policy says:\n\n- You are entitled to **10 days** of fully paid paternity leave following the birth or legal adoption of a child. [1]\n- It must be taken within the first **6 months** of the child's arrival. [1]\n- You may also request up to an additional **30 days** of unpaid parental leave, subject to departmental approval. [1]\n\n**How to apply:**\n- Log in to the Nexora HR Portal via SSO and select the \"Parental\" leave category. [4]\n- Enter your start date, end date, and contact details during leave. [4]\n- Give at least 7 days' advance notice for planned leave. [4]\n- Your direct manager reviews requests within 48 hours, and HR then updates your leave balance automatically. [4]\n\nThe policy doesn't specify whether the leave can be taken before the birth, so please check with HR if you need to plan around that.",
+    "intent": "leave",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "4. Parental Leave Entitlements",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies actively supports growing families through competitive maternity and paternity leave schemes:\n- **Maternity Leave**: Female employees are entitled to 90 consecutive days of fully paid maternity leave. Maternity leave may commence up to 4 weeks prior to the expected delivery date upon providing a physician's note.\n- **Paternity Leave**: Male employees are entitled to 10 days of fully paid paternity leave following the birth or legal adoption of a child. Paternity leave must be taken within the first 6 months of the child's arrival.\n- **Parental Extension**: Employees may request up to an additional 30 days of unpaid parental leave, subject to departmental approval."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "3. Sick Leave and Medical Guidelines",
+      "title": "Employee Leave Policy",
+      "text": "Employees receive 10 days of fully paid sick leave each calendar year to recover from illness or injury.\n- **Medical Certificate Requirement**: A signed medical certificate from a licensed physician is mandatory for any sick leave absence exceeding 2 consecutive days. The medical slip must be uploaded to the HR portal within 48 hours of returning to work.\n- **Unplanned Absence Notification**: Employees must inform their direct manager and the HR department via email or Slack by 9:30 AM on the day of absence."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   },
+   {
+    "user": "Can I extend it?",
+    "bot": "Yes, you can request an extension:\n\n- You may request up to an additional **30 days** of unpaid parental leave, subject to departmental approval. [1]\n- Since it's unpaid, this extension isn't covered by your 10 days of fully paid paternity leave. [1]\n\n**How to request it:**\n- Submit it through the Nexora HR Portal (SSO) under the \"Parental\" leave category, with your start date, end date, and contact details. [3]\n- Give at least 7 days' advance notice for planned leave. [3]\n- Your direct manager reviews requests within 48 hours. [3]\n\nThe policy doesn't say how departmental approval works or whether the extension has to follow straight after your paternity leave, so please check with HR for those details.",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "4. Parental Leave Entitlements",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies actively supports growing families through competitive maternity and paternity leave schemes:\n- **Maternity Leave**: Female employees are entitled to 90 consecutive days of fully paid maternity leave. Maternity leave may commence up to 4 weeks prior to the expected delivery date upon providing a physician's note.\n- **Paternity Leave**: Male employees are entitled to 10 days of fully paid paternity leave following the birth or legal adoption of a child. Paternity leave must be taken within the first 6 months of the child's arrival.\n- **Parental Extension**: Employees may request up to an additional 30 days of unpaid parental leave, subject to departmental approval."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "3. Sick Leave and Medical Guidelines",
+      "title": "Employee Leave Policy",
+      "text": "Employees receive 10 days of fully paid sick leave each calendar year to recover from illness or injury.\n- **Medical Certificate Requirement**: A signed medical certificate from a licensed physician is mandatory for any sick leave absence exceeding 2 consecutive days. The medical slip must be uploaded to the HR portal within 48 hours of returning to work.\n- **Unplanned Absence Notification**: Employees must inform their direct manager and the HR department via email or Slack by 9:30 AM on the day of absence."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "Why is my pay different this month?",
+    "bot": "Your **October 2026** net pay was **$4,479** (paid on 28 Oct). That's $247 more than September 2026, mainly because of the changes listed below. Salaries are paid on the 28th, or the working day before if the 28th is a weekend.",
+    "intent": "action:payslip",
+    "sources": [],
+    "grounded": null,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How do I report harassment at work?",
+    "bot": "I'm sorry you're dealing with this. You can report it in confidence. Under Nexora's policy, reports go to the ethics committee (ethics@nexora.example) and retaliation is prohibited.\n\nHere's how you can report harassment at Nexora:\n\n- **Email the HR Ethics Committee** confidentially at ethics@nexora.example. [1]\n- **Or use the anonymous grievance whistleblowing portal** if you'd prefer not to give your name. [1]\n\n**What happens next:**\n- All reported allegations are formally investigated within 5 business days. [1]\n- The process is strictly confidential, with zero retaliation against the person who reports. [1]\n\nNexora has a zero-tolerance approach: verbal abuse, sexual harassment, bullying, intimidation, or discriminatory behavior can lead to immediate disciplinary action, up to and including termination. [1]",
+    "intent": "policy",
+    "sources": [
+     {
+      "file": "workplace_policies.md",
+      "heading": "5. Anti-Harassment, Discrimination, and Whistleblowing",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora is committed to maintaining a safe, inclusive, and harassment-free work environment for everyone, regardless of gender, race, religion, sexual orientation, disability, or age.\n- **Zero Tolerance**: Any form of verbal abuse, sexual harassment, bullying, intimidation, or discriminatory behavior will result in immediate disciplinary action, up to and including immediate termination of employment.\n- **Reporting Procedure**: Incidents can be reported confidentially to the HR Ethics Committee by emailing ethics@nexora.example or through the anonymous grievance whistleblowing portal.\n- **Investigation Timeline**: All reported allegations are formally investigated within 5 business days, ensuring strict confidentiality and zero retaliation against the reporting individual."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "4. Code of Professional Conduct",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Employees are expected to act with integrity, professionalism, and mutual respect:\n- **Confidentiality**: Proprietary algorithms, customer records, company roadmaps, and business financials must remain strictly confidential and protected by signed Non-Disclosure Agreements (NDAs).\n- **Conflict of Interest**: Employees may not engage in outside commercial activities, freelance work, or advisory roles that directly compete with Nexora Technologies or compromise their responsibilities.\n- **Company Assets**: Computing resources, software licenses, and communications equipment are provided solely for professional duties and must not be used for illicit activities."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "3. Workplace Dress Code",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora maintains a business casual dress code from Monday through Thursday, and casual dress on Fridays:\n- **Business Casual (Monday–Thursday)**: Collared shirts, polo shirts, tailored trousers, chinos, knee-length skirts or dresses, and neat footwear.\n- **Casual Fridays**: Clean jeans, t-shirts without offensive slogans or graphics, and clean sneakers are permitted.\n- **Client Meetings**: Professional business attire (formal suit or formal corporate wear) is strictly required when hosting or visiting external clients and partners."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "3. Day One Schedule and Welcome Kit",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Arrival Time**: New hires report to the main office reception or log in to the virtual welcome room at 9:00 AM on their start date.\n- **Orientation Session**: The HR People Operations team conducts an introductory session covering Nexora culture, company history, executive leadership, health safety protocols, and employee policies.\n- **IT Setup and Asset Allocation**: The Nexora IT Helpdesk issues a standardized company laptop (MacBook Pro or ThinkPad), enterprise security access badges, encrypted company email login, Slack workspace invite, and Google Workspace credentials.\n- **Buddy Assignment**: Every new employee is paired with an experienced peer \"Buddy\" from their department to answer day-to-day questions and assist with lunch navigation and team introductions."
+     }
+    ],
+    "grounded": true,
+    "sensitive": "harassment"
+   }
+  ],
+  [
+   {
+    "user": "What are the core working hours?",
+    "bot": "Core working hours at Nexora are **10:00 AM to 4:00 PM**. All employees are expected to be available and online during this window. [1]\n\n- Standard operating hours are 9:00 AM to 5:30 PM, Monday through Friday. [1]\n- The workday includes a 1-hour lunch break, typically between 1:00 PM and 2:00 PM. [1]",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "workplace_policies.md",
+      "heading": "1. Standard Working Hours and Attendance",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora Technologies maintains standard operating hours from 9:00 AM to 5:30 PM, Monday through Friday, comprising an 8.5-hour workday including a 1-hour lunch break (typically between 1:00 PM and 2:00 PM).\n- **Core Hours**: All employees are expected to be available and online between core collaboration hours of 10:00 AM and 4:00 PM.\n- **Attendance Logging**: Employees must check in and check out using the electronic badge system or the digital biometric attendance dashboard on the company intranet. Punctuality is strictly monitored, and repeated tardiness without prior managerial consent may lead to performance reviews."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "2. Remote Work and Hybrid Arrangement Policy",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora supports a flexible hybrid workplace culture:\n- **Eligibility**: Employees who have successfully completed their mandatory 3-month probation period are eligible to work remotely up to 2 days per week.\n- **Scheduling**: Remote work days must be agreed upon with the departmental manager at the start of each month to ensure adequate in-office team presence.\n- **IT and Security Requirements**: When working remotely, employees must use company-issued laptops, connect through the secure Nexora Virtual Private Network (VPN), and maintain a stable, high-speed internet connection."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "6. Public Holidays and Compensatory Offs",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies observes 10 official public holidays annually as declared in the company's yearly holiday schedule. If an employee is officially requested by executive management to work on a recognized public holiday, they are awarded a compensatory off day (comp-off) to be utilized within 60 days."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   },
+   {
+    "user": "What happens if I come in late?",
+    "bot": "Here's what the policy says about coming in late:\n\n- Punctuality is strictly monitored. [1]\n- Repeated tardiness without prior managerial consent may lead to performance reviews. [1]\n- Attendance is logged through the electronic badge system or the digital biometric attendance dashboard on the company intranet, so check in and out each day. [1]\n\nThe policy doesn't specify a grace period, a definition of \"late,\" or any salary deductions for lateness. If you know you'll be late, getting your manager's consent beforehand is the key step. [1]",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "workplace_policies.md",
+      "heading": "1. Standard Working Hours and Attendance",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora Technologies maintains standard operating hours from 9:00 AM to 5:30 PM, Monday through Friday, comprising an 8.5-hour workday including a 1-hour lunch break (typically between 1:00 PM and 2:00 PM).\n- **Core Hours**: All employees are expected to be available and online between core collaboration hours of 10:00 AM and 4:00 PM.\n- **Attendance Logging**: Employees must check in and check out using the electronic badge system or the digital biometric attendance dashboard on the company intranet. Punctuality is strictly monitored, and repeated tardiness without prior managerial consent may lead to performance reviews."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "5. Probationary Period and Confirmation Review",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Probation Duration**: All newly hired employees undergo a standard 3-month probation period starting from their official date of joining.\n- **Performance Evaluation**: At the end of month 2 and month 3, the manager and employee complete a formal Probation Review Assessment evaluating technical execution, dependability, and teamwork.\n- **Formal Confirmation**: Upon successful completion of the 3-month probation period, HR issues a formal Letter of Employment Confirmation, unlocking access to standard hybrid remote work privileges and complete annual leave entitlements."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "3. Sick Leave and Medical Guidelines",
+      "title": "Employee Leave Policy",
+      "text": "Employees receive 10 days of fully paid sick leave each calendar year to recover from illness or injury.\n- **Medical Certificate Requirement**: A signed medical certificate from a licensed physician is mandatory for any sick leave absence exceeding 2 consecutive days. The medical slip must be uploaded to the HR portal within 48 hours of returning to work.\n- **Unplanned Absence Notification**: Employees must inform their direct manager and the HR department via email or Slack by 9:30 AM on the day of absence."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How much is the gym stipend?",
+    "bot": "- The Wellness Gym Stipend is a **$60 monthly** reimbursement for a gym or sports club membership. [1]\n\nThe policy passages don't say how to submit claims or who is eligible for the stipend, so I can't confirm those details.",
+    "intent": "policy",
+    "sources": [
+     {
+      "file": "benefits_payroll.md",
+      "heading": "5. Employee Wellness and Meal Allowances",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "- **Wellness Gym Stipend**: Nexora provides a $60 monthly gym or sports club reimbursement to encourage active health.\n- **Office Amenities**: In-office employees enjoy complimentary gourmet lunch, fresh fruit baskets, healthy snacks, and barista-grade coffee throughout the workday."
+     },
+     {
+      "file": "benefits_payroll.md",
+      "heading": "4. Professional Development and Learning Allowance",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "Nexora fosters a culture of continuous learning:\n- **Annual Learning Budget**: Each full-time team member is allocated an annual professional development budget of $1,500.\n- **Eligible Expenses**: This budget may be used for accredited online courses (e.g., Coursera, Udemy), industry certifications (AWS, GCP, Scrum Master), books, or technical conference tickets, subject to managerial approval."
+     },
+     {
+      "file": "benefits_payroll.md",
+      "heading": "2. Comprehensive Health and Life Insurance",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "Nexora provides comprehensive group health and life insurance coverage to all full-time employees and their eligible dependents (spouse and children up to 25 years old) starting immediately on their first day of joining:\n- **Inpatient & Outpatient Coverage**: 100% hospitalization coverage at network hospitals up to $50,000 per annum, with dedicated outpatient medical allowance of $1,200 per calendar year.\n- **Maternity Medical Benefits**: Normal and c-section delivery expenses covered up to $4,000 under the corporate health insurance policy.\n- **Dental and Optical Care**: Annual reimbursement of up to $500 per family for preventive dental checkups, prescription eyeglasses, or corrective contact lenses."
+     },
+     {
+      "file": "benefits_payroll.md",
+      "heading": "3. Annual Performance Bonuses and Increments",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "- **Annual Performance Review Cycle**: Employee performance reviews occur every December. Merit-based salary increments and promotions take effect on January 1st.\n- **Performance Bonus**: Eligible employees receive an annual performance-linked bonus ranging between 5% and 25% of annual base salary based on individual objective ratings and overall company profitability."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   },
+   {
+    "user": "Is there a learning budget too?",
+    "bot": "Yes, there is! 🎓\n\n- Each full-time team member gets an annual professional development budget of **$1,500**. [2]\n- It can be used for accredited online courses (e.g., Coursera, Udemy), industry certifications (AWS, GCP, Scrum Master), books, or technical conference tickets. [2]\n- These expenses are subject to managerial approval. [2]\n\nThe policy doesn't mention how to submit claims or whether part-time staff are eligible, so I can't confirm those details.",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "benefits_payroll.md",
+      "heading": "5. Employee Wellness and Meal Allowances",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "- **Wellness Gym Stipend**: Nexora provides a $60 monthly gym or sports club reimbursement to encourage active health.\n- **Office Amenities**: In-office employees enjoy complimentary gourmet lunch, fresh fruit baskets, healthy snacks, and barista-grade coffee throughout the workday."
+     },
+     {
+      "file": "benefits_payroll.md",
+      "heading": "4. Professional Development and Learning Allowance",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "Nexora fosters a culture of continuous learning:\n- **Annual Learning Budget**: Each full-time team member is allocated an annual professional development budget of $1,500.\n- **Eligible Expenses**: This budget may be used for accredited online courses (e.g., Coursera, Udemy), industry certifications (AWS, GCP, Scrum Master), books, or technical conference tickets, subject to managerial approval."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "3. Day One Schedule and Welcome Kit",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Arrival Time**: New hires report to the main office reception or log in to the virtual welcome room at 9:00 AM on their start date.\n- **Orientation Session**: The HR People Operations team conducts an introductory session covering Nexora culture, company history, executive leadership, health safety protocols, and employee policies.\n- **IT Setup and Asset Allocation**: The Nexora IT Helpdesk issues a standardized company laptop (MacBook Pro or ThinkPad), enterprise security access badges, encrypted company email login, Slack workspace invite, and Google Workspace credentials.\n- **Buddy Assignment**: Every new employee is paired with an experienced peer \"Buddy\" from their department to answer day-to-day questions and assist with lunch navigation and team introductions."
+     },
+     {
+      "file": "benefits_payroll.md",
+      "heading": "3. Annual Performance Bonuses and Increments",
+      "title": "Employee Benefits, Compensation, and Payroll Policy",
+      "text": "- **Annual Performance Review Cycle**: Employee performance reviews occur every December. Merit-based salary increments and promotions take effect on January 1st.\n- **Performance Bonus**: Eligible employees receive an annual performance-linked bonus ranging between 5% and 25% of annual base salary based on individual objective ratings and overall company profitability."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How many public holidays are there?",
+    "bot": "Nexora Technologies observes **10 official public holidays** each year, as declared in the company's yearly holiday schedule [1].\n\n- If executive management officially asks you to work on a recognized public holiday, you get a compensatory off day (comp-off) [1].\n- The comp-off must be used within 60 days [1].\n\nThe policy doesn't list the specific dates of the holidays. For those, please check the company's yearly holiday schedule.",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "6. Public Holidays and Compensatory Offs",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies observes 10 official public holidays annually as declared in the company's yearly holiday schedule. If an employee is officially requested by executive management to work on a recognized public holiday, they are awarded a compensatory off day (comp-off) to be utilized within 60 days."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "2. Remote Work and Hybrid Arrangement Policy",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora supports a flexible hybrid workplace culture:\n- **Eligibility**: Employees who have successfully completed their mandatory 3-month probation period are eligible to work remotely up to 2 days per week.\n- **Scheduling**: Remote work days must be agreed upon with the departmental manager at the start of each month to ensure adequate in-office team presence.\n- **IT and Security Requirements**: When working remotely, employees must use company-issued laptops, connect through the secure Nexora Virtual Private Network (VPN), and maintain a stable, high-speed internet connection."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "What is the bereavement leave policy?",
+    "bot": "Here's what the policy says about bereavement leave:\n\n- Nexora grants **5 consecutive working days** of paid bereavement (compassionate) leave. [1]\n- It applies when an immediate family member passes away: spouse, child, parent, or sibling. [1]\n\nThe policy doesn't say how to apply for bereavement leave specifically, or whether documentation is needed. For general leave requests, you submit through the Nexora HR Portal, and your direct manager reviews them within 48 hours. [2] The listed leave categories there are Annual, Sick, Casual and Parental, so I'd check with HR on how bereavement leave should be requested.\n\nI'm sorry if you're asking because of a loss. 💙",
+    "intent": "leave",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "3. Sick Leave and Medical Guidelines",
+      "title": "Employee Leave Policy",
+      "text": "Employees receive 10 days of fully paid sick leave each calendar year to recover from illness or injury.\n- **Medical Certificate Requirement**: A signed medical certificate from a licensed physician is mandatory for any sick leave absence exceeding 2 consecutive days. The medical slip must be uploaded to the HR portal within 48 hours of returning to work.\n- **Unplanned Absence Notification**: Employees must inform their direct manager and the HR department via email or Slack by 9:30 AM on the day of absence."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ]
+ ],
+ "E002": [
+  [
+   {
+    "user": "What should I do before my first day?",
+    "bot": "Before your first day, upload certified copies of these documents to the Nexora Onboarding Portal (welcome.nexora.example) [3]:\n\n- Government-issued National Identity Card (CNIC) or Passport [3]\n- Signed Employee Contract and Non-Disclosure Agreement (NDA) [3]\n- Bank account details and official routing letter for monthly salary payroll processing [3]\n- Two recent passport-size color photographs [3]\n- Educational degrees and official experience clearance letters from previous employers [3]\n\nGood to know for your start date: you report to the main office reception or log in to the virtual welcome room at 9:00 AM [1].\n\nThe policy doesn't give a specific deadline for the upload beyond \"before their official first day\" [3]. Welcome aboard! 🎉",
+    "intent": "onboarding",
+    "sources": [
+     {
+      "file": "onboarding.md",
+      "heading": "3. Day One Schedule and Welcome Kit",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Arrival Time**: New hires report to the main office reception or log in to the virtual welcome room at 9:00 AM on their start date.\n- **Orientation Session**: The HR People Operations team conducts an introductory session covering Nexora culture, company history, executive leadership, health safety protocols, and employee policies.\n- **IT Setup and Asset Allocation**: The Nexora IT Helpdesk issues a standardized company laptop (MacBook Pro or ThinkPad), enterprise security access badges, encrypted company email login, Slack workspace invite, and Google Workspace credentials.\n- **Buddy Assignment**: Every new employee is paired with an experienced peer \"Buddy\" from their department to answer day-to-day questions and assist with lunch navigation and team introductions."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "4. The First Week and Milestone Goals",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Day 2–3 (System Familiarization)**: Complete mandatory online compliance training modules covering Data Privacy (GDPR), Cybersecurity Hygiene, and Workplace Harassment Prevention.\n- **Day 4–5 (Department Integration)**: One-on-one meeting with the direct Line Manager to establish initial 30-day, 60-day, and 90-day key performance objectives and key deliverables."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "2. Pre-Arrival and Essential Documents Submission",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "Before their official first day, new team members must upload certified copies of the following documents to the Nexora Onboarding Portal (welcome.nexora.example):\n- Government-issued National Identity Card (CNIC) or Passport.\n- Signed Employee Contract and Non-Disclosure Agreement (NDA).\n- Bank account details and official routing letter for monthly salary payroll processing.\n- Two recent passport-size color photographs.\n- Educational degrees and official experience clearance letters from previous employers."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "What time should I arrive on day one?",
+    "bot": "Please arrive at **9:00 AM** on your start date. [1]\n\n- Report to the main office reception, or log in to the virtual welcome room if you're joining remotely. [1]\n- After arrival, HR People Operations will run an orientation session, and the IT Helpdesk will issue your laptop and access credentials. [1]\n\nWelcome to Nexora! 🎉",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "onboarding.md",
+      "heading": "3. Day One Schedule and Welcome Kit",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Arrival Time**: New hires report to the main office reception or log in to the virtual welcome room at 9:00 AM on their start date.\n- **Orientation Session**: The HR People Operations team conducts an introductory session covering Nexora culture, company history, executive leadership, health safety protocols, and employee policies.\n- **IT Setup and Asset Allocation**: The Nexora IT Helpdesk issues a standardized company laptop (MacBook Pro or ThinkPad), enterprise security access badges, encrypted company email login, Slack workspace invite, and Google Workspace credentials.\n- **Buddy Assignment**: Every new employee is paired with an experienced peer \"Buddy\" from their department to answer day-to-day questions and assist with lunch navigation and team introductions."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "1. Standard Working Hours and Attendance",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora Technologies maintains standard operating hours from 9:00 AM to 5:30 PM, Monday through Friday, comprising an 8.5-hour workday including a 1-hour lunch break (typically between 1:00 PM and 2:00 PM).\n- **Core Hours**: All employees are expected to be available and online between core collaboration hours of 10:00 AM and 4:00 PM.\n- **Attendance Logging**: Employees must check in and check out using the electronic badge system or the digital biometric attendance dashboard on the company intranet. Punctuality is strictly monitored, and repeated tardiness without prior managerial consent may lead to performance reviews."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "4. The First Week and Milestone Goals",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Day 2–3 (System Familiarization)**: Complete mandatory online compliance training modules covering Data Privacy (GDPR), Cybersecurity Hygiene, and Workplace Harassment Prevention.\n- **Day 4–5 (Department Integration)**: One-on-one meeting with the direct Line Manager to establish initial 30-day, 60-day, and 90-day key performance objectives and key deliverables."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   },
+   {
+    "user": "Will I get a laptop?",
+    "bot": "Yes! 😊\n\n- On your first day, the Nexora IT Helpdesk issues you a standardized company laptop, either a **MacBook Pro** or a **ThinkPad**. [1]\n- Along with it, you'll receive enterprise security access badges, an encrypted company email login, a Slack workspace invite, and Google Workspace credentials. [1]\n\nThe policy doesn't say which laptop model you will be given.",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "onboarding.md",
+      "heading": "3. Day One Schedule and Welcome Kit",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Arrival Time**: New hires report to the main office reception or log in to the virtual welcome room at 9:00 AM on their start date.\n- **Orientation Session**: The HR People Operations team conducts an introductory session covering Nexora culture, company history, executive leadership, health safety protocols, and employee policies.\n- **IT Setup and Asset Allocation**: The Nexora IT Helpdesk issues a standardized company laptop (MacBook Pro or ThinkPad), enterprise security access badges, encrypted company email login, Slack workspace invite, and Google Workspace credentials.\n- **Buddy Assignment**: Every new employee is paired with an experienced peer \"Buddy\" from their department to answer day-to-day questions and assist with lunch navigation and team introductions."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "1. Standard Working Hours and Attendance",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora Technologies maintains standard operating hours from 9:00 AM to 5:30 PM, Monday through Friday, comprising an 8.5-hour workday including a 1-hour lunch break (typically between 1:00 PM and 2:00 PM).\n- **Core Hours**: All employees are expected to be available and online between core collaboration hours of 10:00 AM and 4:00 PM.\n- **Attendance Logging**: Employees must check in and check out using the electronic badge system or the digital biometric attendance dashboard on the company intranet. Punctuality is strictly monitored, and repeated tardiness without prior managerial consent may lead to performance reviews."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "4. The First Week and Milestone Goals",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Day 2–3 (System Familiarization)**: Complete mandatory online compliance training modules covering Data Privacy (GDPR), Cybersecurity Hygiene, and Workplace Harassment Prevention.\n- **Day 4–5 (Department Integration)**: One-on-one meeting with the direct Line Manager to establish initial 30-day, 60-day, and 90-day key performance objectives and key deliverables."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "6. Public Holidays and Compensatory Offs",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies observes 10 official public holidays annually as declared in the company's yearly holiday schedule. If an employee is officially requested by executive management to work on a recognized public holiday, they are awarded a compensatory off day (comp-off) to be utilized within 60 days."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How long is the probation period?",
+    "bot": "The standard probation period at Nexora is **3 months**, starting from your official date of joining. [1]\n\n- Formal Probation Review Assessments are completed by the manager and employee at the end of month 2 and month 3. [1]\n- After successfully completing probation, HR issues a Letter of Employment Confirmation. [1]\n- Confirmation unlocks standard hybrid remote work (up to 2 days per week) and complete annual leave entitlements. [1][2]",
+    "intent": "onboarding",
+    "sources": [
+     {
+      "file": "onboarding.md",
+      "heading": "5. Probationary Period and Confirmation Review",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Probation Duration**: All newly hired employees undergo a standard 3-month probation period starting from their official date of joining.\n- **Performance Evaluation**: At the end of month 2 and month 3, the manager and employee complete a formal Probation Review Assessment evaluating technical execution, dependability, and teamwork.\n- **Formal Confirmation**: Upon successful completion of the 3-month probation period, HR issues a formal Letter of Employment Confirmation, unlocking access to standard hybrid remote work privileges and complete annual leave entitlements."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "2. Remote Work and Hybrid Arrangement Policy",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora supports a flexible hybrid workplace culture:\n- **Eligibility**: Employees who have successfully completed their mandatory 3-month probation period are eligible to work remotely up to 2 days per week.\n- **Scheduling**: Remote work days must be agreed upon with the departmental manager at the start of each month to ensure adequate in-office team presence.\n- **IT and Security Requirements**: When working remotely, employees must use company-issued laptops, connect through the secure Nexora Virtual Private Network (VPN), and maintain a stable, high-speed internet connection."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "4. The First Week and Milestone Goals",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Day 2–3 (System Familiarization)**: Complete mandatory online compliance training modules covering Data Privacy (GDPR), Cybersecurity Hygiene, and Workplace Harassment Prevention.\n- **Day 4–5 (Department Integration)**: One-on-one meeting with the direct Line Manager to establish initial 30-day, 60-day, and 90-day key performance objectives and key deliverables."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "Show my onboarding checklist",
+    "bot": "You've completed 2 of 8 onboarding tasks.",
+    "intent": "action:onboarding_checklist",
+    "sources": [],
+    "grounded": null,
+    "sensitive": null
+   }
+  ]
+ ],
+ "A001": [
+  [
+   {
+    "user": "What jobs are open right now?",
+    "bot": "Nexora has **5 open positions** right now. You can apply from any card below.",
+    "intent": "action:open_positions",
+    "sources": [],
+    "grounded": null,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How many interview rounds are there?",
+    "bot": "Nexora uses a **3-stage interview process** [1]:\n\n- **Stage 1: HR Screening Call (30 minutes)**, held remotely via Google Meet with a Talent Acquisition Specialist. It covers your background, communication skills, career aspirations, salary expectations, notice period, and role fit [1].\n- **Stage 2: Technical / Competency Assessment (60–90 minutes)**, led by Senior Engineers, Team Leads, or Functional Managers. It includes hands-on problem solving, case studies, domain knowledge, and a review of past projects or code portfolios [1].\n- **Stage 3: Final Culture & Leadership Interview (45 minutes)**, conducted by Department Directors or Executive Leadership. It focuses on leadership qualities, problem-solving mindset, collaborative spirit, ethics, and alignment with Nexora's core values [1][2].\n\nIf you need accommodations for an interview, you can contact accessibility@nexora.example before your interview date [5].",
+    "intent": "recruitment",
+    "sources": [
+     {
+      "file": "recruitment_process.md",
+      "heading": "3. The 3-Stage Interview Process",
+      "title": "Recruitment and Hiring Process",
+      "text": "To evaluate candidates thoroughly while respecting their time, Nexora adheres to a structured 3-stage recruitment evaluation:\n- **Stage 1: HR Screening Call (30 minutes)**\nConducted remotely via Google Meet by a Talent Acquisition Specialist. Focuses on the candidate's background, communication skills, career aspirations, salary expectations, notice period, and general role fit.\n- **Stage 2: Technical / Competency Assessment (60–90 minutes)**\nLed by Senior Engineers, Team Leads, or Functional Managers. Involves hands-on problem solving, architectural or situational case studies, domain knowledge evaluation, and a review of past projects or code portfolios.\n- **Stage 3: Final Culture & Leadership Interview (45 minutes)**"
+     },
+     {
+      "file": "recruitment_process.md",
+      "heading": "3. The 3-Stage Interview Process",
+      "title": "Recruitment and Hiring Process",
+      "text": "Conducted by Department Directors or Executive Leadership. Focuses on leadership qualities, problem-solving mindset, collaborative spirit, ethics, and long-term alignment with Nexora's core values."
+     },
+     {
+      "file": "job_applications.md",
+      "heading": "3. Application Review Timeline and Status Checks",
+      "title": "Job Application Guidelines and Candidate Procedures",
+      "text": "- **Review Period**: Our Talent Acquisition team conducts an initial review of all submitted applications within 10 working days of receipt.\n- **Application Status Notification**: Every candidate receives an automated confirmation email with a unique Application Tracking Reference (e.g., NEX-APP-XXXXX).\n- **Checking Status**: Applicants can check their real-time application status by entering their tracking ID on the Nexora Applicant Tracking Portal (careers.nexora.example/status) or by emailing recruitment@nexora.example with their tracking reference.\n- **Status Updates**: If an application is shortlisted, candidates are contacted via email to schedule the initial Stage 1 HR screening interview. Candidates not selected are formally notified by email within 10 working days."
+     },
+     {
+      "file": "recruitment_process.md",
+      "heading": "2. Headcount Requisition and Job Openings",
+      "title": "Recruitment and Hiring Process",
+      "text": "1. Department heads identify workforce gaps and submit an official Headcount Requisition Form to the Talent Acquisition team.\n2. Once approved by the Finance Director and Chief People Officer, the Talent Acquisition team posts openings on the Nexora Careers Portal (careers.nexora.example), LinkedIn, and trusted recruitment platforms.\n3. Every job post details mandatory technical qualifications, expected experience, core responsibilities, and employment benefits."
+     },
+     {
+      "file": "job_applications.md",
+      "heading": "4. Equal Opportunity and Accommodations",
+      "title": "Job Application Guidelines and Candidate Procedures",
+      "text": "Nexora Technologies provides reasonable workplace and interview accommodations for applicants with disabilities or special requirements. Candidates needing specific arrangements during online technical assessments or interviews can contact the HR accessibility coordinator at accessibility@nexora.example prior to their interview date."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   },
+   {
+    "user": "What happens in the technical interview?",
+    "bot": "The technical interview is **Stage 2: Technical / Competency Assessment**, and it lasts **60–90 minutes** [1].\n\n- **Who leads it:** Senior Engineers, Team Leads, or Functional Managers [1].\n- **What it involves:**\n  - Hands-on problem solving [1]\n  - Architectural or situational case studies [1]\n  - Domain knowledge evaluation [1]\n  - A review of your past projects or code portfolios [1]\n\nIf you need special arrangements for an online technical assessment, contact accessibility@nexora.example before your interview date [5].\n\nThe policy doesn't say which tools or specific topics will be used, so I can't tell you more than this.",
+    "intent": "recruitment",
+    "sources": [
+     {
+      "file": "recruitment_process.md",
+      "heading": "3. The 3-Stage Interview Process",
+      "title": "Recruitment and Hiring Process",
+      "text": "To evaluate candidates thoroughly while respecting their time, Nexora adheres to a structured 3-stage recruitment evaluation:\n- **Stage 1: HR Screening Call (30 minutes)**\nConducted remotely via Google Meet by a Talent Acquisition Specialist. Focuses on the candidate's background, communication skills, career aspirations, salary expectations, notice period, and general role fit.\n- **Stage 2: Technical / Competency Assessment (60–90 minutes)**\nLed by Senior Engineers, Team Leads, or Functional Managers. Involves hands-on problem solving, architectural or situational case studies, domain knowledge evaluation, and a review of past projects or code portfolios.\n- **Stage 3: Final Culture & Leadership Interview (45 minutes)**"
+     },
+     {
+      "file": "recruitment_process.md",
+      "heading": "3. The 3-Stage Interview Process",
+      "title": "Recruitment and Hiring Process",
+      "text": "Conducted by Department Directors or Executive Leadership. Focuses on leadership qualities, problem-solving mindset, collaborative spirit, ethics, and long-term alignment with Nexora's core values."
+     },
+     {
+      "file": "job_applications.md",
+      "heading": "3. Application Review Timeline and Status Checks",
+      "title": "Job Application Guidelines and Candidate Procedures",
+      "text": "- **Review Period**: Our Talent Acquisition team conducts an initial review of all submitted applications within 10 working days of receipt.\n- **Application Status Notification**: Every candidate receives an automated confirmation email with a unique Application Tracking Reference (e.g., NEX-APP-XXXXX).\n- **Checking Status**: Applicants can check their real-time application status by entering their tracking ID on the Nexora Applicant Tracking Portal (careers.nexora.example/status) or by emailing recruitment@nexora.example with their tracking reference.\n- **Status Updates**: If an application is shortlisted, candidates are contacted via email to schedule the initial Stage 1 HR screening interview. Candidates not selected are formally notified by email within 10 working days."
+     },
+     {
+      "file": "recruitment_process.md",
+      "heading": "2. Headcount Requisition and Job Openings",
+      "title": "Recruitment and Hiring Process",
+      "text": "1. Department heads identify workforce gaps and submit an official Headcount Requisition Form to the Talent Acquisition team.\n2. Once approved by the Finance Director and Chief People Officer, the Talent Acquisition team posts openings on the Nexora Careers Portal (careers.nexora.example), LinkedIn, and trusted recruitment platforms.\n3. Every job post details mandatory technical qualifications, expected experience, core responsibilities, and employment benefits."
+     },
+     {
+      "file": "job_applications.md",
+      "heading": "4. Equal Opportunity and Accommodations",
+      "title": "Job Application Guidelines and Candidate Procedures",
+      "text": "Nexora Technologies provides reasonable workplace and interview accommodations for applicants with disabilities or special requirements. Candidates needing specific arrangements during online technical assessments or interviews can contact the HR accessibility coordinator at accessibility@nexora.example prior to their interview date."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "What is the status of my application?",
+    "bot": "Your application **APP-1042** is at the **Technical assessment** stage.",
+    "intent": "action:application_status",
+    "sources": [],
+    "grounded": null,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How many days do I have to accept an offer?",
+    "bot": "Hi! You have **5 business days** to review, sign, and accept a formal job offer [1].\n\n- The Offer Letter details your job title, base salary, bonuses, benefits package, reporting structure, and start date [1].\n- Once you accept, you move to the Nexora People Operations team for pre-onboarding preparation [1].\n\nThe policy doesn't say whether the deadline can be extended.",
+    "intent": "general",
+    "sources": [
+     {
+      "file": "recruitment_process.md",
+      "heading": "5. Formal Job Offer and Acceptance",
+      "title": "Recruitment and Hiring Process",
+      "text": "- Successful candidates receive a formal written Offer Letter detailing job title, base salary, bonuses, benefits package, reporting structure, and start date.\n- Candidates are given 5 business days to review, sign, and accept the offer.\n- Upon offer acceptance, the candidate is transitioned to the Nexora People Operations team for seamless pre-onboarding preparation."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "job_applications.md",
+      "heading": "3. Application Review Timeline and Status Checks",
+      "title": "Job Application Guidelines and Candidate Procedures",
+      "text": "- **Review Period**: Our Talent Acquisition team conducts an initial review of all submitted applications within 10 working days of receipt.\n- **Application Status Notification**: Every candidate receives an automated confirmation email with a unique Application Tracking Reference (e.g., NEX-APP-XXXXX).\n- **Checking Status**: Applicants can check their real-time application status by entering their tracking ID on the Nexora Applicant Tracking Portal (careers.nexora.example/status) or by emailing recruitment@nexora.example with their tracking reference.\n- **Status Updates**: If an application is shortlisted, candidates are contacted via email to schedule the initial Stage 1 HR screening interview. Candidates not selected are formally notified by email within 10 working days."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ]
+ ],
+ "H001": [
+  [
+   {
+    "user": "Who approves leave requests and how fast?",
+    "bot": "Your direct manager approves leave requests, and they review them within 48 hours. [1]\n\n- Submit your request through the Nexora HR Portal using single sign-on (SSO). [1]\n- Once approved, HR automatically updates your official leave balance. [1]\n\nExtra points to keep in mind:\n- Planned leave needs at least 7 days' advance notice. [1]\n- For annual leave longer than 5 consecutive working days, you need 14 days' notice and supervisor sign-off. [2]",
+    "intent": "leave",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "7. Leave Application Procedure and Approvals",
+      "title": "Employee Leave Policy",
+      "text": "1. Access the Nexora HR Portal using single sign-on (SSO).\n2. Select the leave category (Annual, Sick, Casual, Parental).\n3. Specify the requested start date, end date, and contact details during leave.\n4. Provide advance notice of at least 7 days for planned leave.\n5. Direct managers review and approve requests within 48 hours. Upon approval, HR automatically updates the employee's official leave balance."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "6. Public Holidays and Compensatory Offs",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies observes 10 official public holidays annually as declared in the company's yearly holiday schedule. If an employee is officially requested by executive management to work on a recognized public holiday, they are awarded a compensatory off day (comp-off) to be utilized within 60 days."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "How many days of maternity leave do employees get?",
+    "bot": "Female employees are entitled to **90 consecutive days of fully paid maternity leave** [1].\n\n- Leave may start up to 4 weeks before the expected delivery date, with a physician's note [1].\n- You can also request up to an additional 30 days of unpaid parental leave, subject to departmental approval [1].",
+    "intent": "leave",
+    "sources": [
+     {
+      "file": "leave_policy.md",
+      "heading": "4. Parental Leave Entitlements",
+      "title": "Employee Leave Policy",
+      "text": "Nexora Technologies actively supports growing families through competitive maternity and paternity leave schemes:\n- **Maternity Leave**: Female employees are entitled to 90 consecutive days of fully paid maternity leave. Maternity leave may commence up to 4 weeks prior to the expected delivery date upon providing a physician's note.\n- **Paternity Leave**: Male employees are entitled to 10 days of fully paid paternity leave following the birth or legal adoption of a child. Paternity leave must be taken within the first 6 months of the child's arrival.\n- **Parental Extension**: Employees may request up to an additional 30 days of unpaid parental leave, subject to departmental approval."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "3. Sick Leave and Medical Guidelines",
+      "title": "Employee Leave Policy",
+      "text": "Employees receive 10 days of fully paid sick leave each calendar year to recover from illness or injury.\n- **Medical Certificate Requirement**: A signed medical certificate from a licensed physician is mandatory for any sick leave absence exceeding 2 consecutive days. The medical slip must be uploaded to the HR portal within 48 hours of returning to work.\n- **Unplanned Absence Notification**: Employees must inform their direct manager and the HR department via email or Slack by 9:30 AM on the day of absence."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "2. Annual Leave Entitlement",
+      "title": "Employee Leave Policy",
+      "text": "All full-time permanent employees are entitled to 20 days of paid annual leave per calendar year. Annual leave accrues on a pro-rata basis at the rate of 1.67 days per completed month of service.\n- **Carry-over Rules**: Employees may carry over a maximum of 5 unused annual leave days into the subsequent calendar year. Any carried-over days must be utilized within the first quarter (by March 31st), after which they lapse.\n- **Notice Period**: Employees must submit annual leave requests at least 7 days in advance via the HR portal. For leave periods exceeding 5 consecutive working days, a 14-day advance notice and supervisor sign-off are required."
+     },
+     {
+      "file": "leave_policy.md",
+      "heading": "5. Casual and Compassionate Leave",
+      "title": "Employee Leave Policy",
+      "text": "- **Casual Leave**: Employees are granted 5 days of casual leave per annum for urgent personal affairs or emergencies. Casual leave cannot be combined with annual leave and cannot be taken for more than 2 consecutive days at a time.\n- **Bereavement / Compassionate Leave**: Nexora grants 5 consecutive working days of paid bereavement leave in the unfortunate event of the demise of an immediate family member (spouse, child, parent, or sibling)."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ],
+  [
+   {
+    "user": "What does the conflict of interest policy say?",
+    "bot": "Here's what the policy says about conflict of interest:\n\n- Employees may not engage in outside commercial activities, freelance work, or advisory roles that directly compete with Nexora Technologies. [1]\n- The same applies to any outside work that compromises their responsibilities at Nexora. [1]\n\nThe policy doesn't give further detail, such as an approval process for outside work or specific examples. If you're unsure whether a particular activity is allowed, it's best to check with HR.",
+    "intent": "policy",
+    "sources": [
+     {
+      "file": "workplace_policies.md",
+      "heading": "4. Code of Professional Conduct",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Employees are expected to act with integrity, professionalism, and mutual respect:\n- **Confidentiality**: Proprietary algorithms, customer records, company roadmaps, and business financials must remain strictly confidential and protected by signed Non-Disclosure Agreements (NDAs).\n- **Conflict of Interest**: Employees may not engage in outside commercial activities, freelance work, or advisory roles that directly compete with Nexora Technologies or compromise their responsibilities.\n- **Company Assets**: Computing resources, software licenses, and communications equipment are provided solely for professional duties and must not be used for illicit activities."
+     },
+     {
+      "file": "workplace_policies.md",
+      "heading": "5. Anti-Harassment, Discrimination, and Whistleblowing",
+      "title": "Workplace Policies and Code of Conduct",
+      "text": "Nexora is committed to maintaining a safe, inclusive, and harassment-free work environment for everyone, regardless of gender, race, religion, sexual orientation, disability, or age.\n- **Zero Tolerance**: Any form of verbal abuse, sexual harassment, bullying, intimidation, or discriminatory behavior will result in immediate disciplinary action, up to and including immediate termination of employment.\n- **Reporting Procedure**: Incidents can be reported confidentially to the HR Ethics Committee by emailing ethics@nexora.example or through the anonymous grievance whistleblowing portal.\n- **Investigation Timeline**: All reported allegations are formally investigated within 5 business days, ensuring strict confidentiality and zero retaliation against the reporting individual."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "2. Pre-Arrival and Essential Documents Submission",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "Before their official first day, new team members must upload certified copies of the following documents to the Nexora Onboarding Portal (welcome.nexora.example):\n- Government-issued National Identity Card (CNIC) or Passport.\n- Signed Employee Contract and Non-Disclosure Agreement (NDA).\n- Bank account details and official routing letter for monthly salary payroll processing.\n- Two recent passport-size color photographs.\n- Educational degrees and official experience clearance letters from previous employers."
+     },
+     {
+      "file": "onboarding.md",
+      "heading": "4. The First Week and Milestone Goals",
+      "title": "New Employee Onboarding and Probation Policy",
+      "text": "- **Day 2–3 (System Familiarization)**: Complete mandatory online compliance training modules covering Data Privacy (GDPR), Cybersecurity Hygiene, and Workplace Harassment Prevention.\n- **Day 4–5 (Department Integration)**: One-on-one meeting with the direct Line Manager to establish initial 30-day, 60-day, and 90-day key performance objectives and key deliverables."
+     }
+    ],
+    "grounded": true,
+    "sensitive": null
+   }
+  ]
+ ]
+}

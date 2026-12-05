@@ -1,0 +1,56 @@
+question,expected_source_file,expected_keywords,category
+How many days of annual leave do employees receive per year?,leave_policy.md,20;annual;leave,Leave
+What is the policy for carrying over unused annual leave?,leave_policy.md,5;annual;carry,Leave
+How many days in advance must I submit an annual leave request?,leave_policy.md,7;advance;portal,Leave
+How many days of sick leave am I entitled to each year?,leave_policy.md,10;sick;leave,Leave
+When is a doctor or medical certificate required for sick leave?,leave_policy.md,medical certificate;2;consecutive,Leave
+What is the maternity leave entitlement for female employees?,leave_policy.md,90;maternity;leave,Leave
+How much paternity leave do male employees receive?,leave_policy.md,10;paternity;leave,Leave
+Can an employee take casual leave for emergencies?,leave_policy.md,5;casual;leave,Leave
+How many bereavement or compassionate leave days are provided?,leave_policy.md,5;bereavement;compassionate,Leave
+What happens if an employee works on a public holiday?,leave_policy.md,compensatory;comp-off;60,Leave
+What are the standard working hours at Nexora?,workplace_policies.md,9:00;5:30;working hours,Workplace policies
+What are the core collaboration hours when employees must be online?,workplace_policies.md,10:00;4:00;core,Workplace policies
+Who is eligible for the hybrid remote work policy?,workplace_policies.md,probation;3;remote,Workplace policies
+How many days per week can employees work remotely?,workplace_policies.md,2;remote;probation,Workplace policies
+What are the IT security requirements for working from home?,workplace_policies.md,vpn;laptop;security,Workplace policies
+What is the dress code from Monday to Thursday?,workplace_policies.md,business casual;chinos;collared,Workplace policies
+Are casual clothes allowed on Fridays?,workplace_policies.md,casual;jeans;sneakers,Workplace policies
+What is expected during external client meetings regarding dress code?,workplace_policies.md,business attire;formal;client,Workplace policies
+Where should an employee report workplace harassment or bullying?,workplace_policies.md,ethics@nexora.example;harassment;committee,Workplace policies
+How quickly are whistleblower allegations investigated?,workplace_policies.md,5;business days;investigated,Workplace policies
+What is Nexora's commitment to equal opportunity employment?,recruitment_process.md,equal opportunity;merit;discriminate,Recruitment
+What are the three stages in Nexora's interview process?,recruitment_process.md,hr screening;technical;final,Recruitment
+How long does the initial HR screening call take?,recruitment_process.md,30;screening;hr,Recruitment
+Who conducts the technical assessment stage?,recruitment_process.md,technical;engineers;leads,Recruitment
+What is evaluated during the final leadership and culture interview?,recruitment_process.md,culture;leadership;values,Recruitment
+Does Nexora conduct background checks before hiring?,recruitment_process.md,background;verification;credential,Recruitment
+How much time does a candidate have to sign and accept a job offer?,recruitment_process.md,5;business days;offer,Recruitment
+Where are official job openings posted?,recruitment_process.md,careers;openings;portal,Recruitment
+Who approves new headcount requisitions before posting?,recruitment_process.md,requisition;director;officer,Recruitment
+Where can I apply for open job positions at Nexora?,job_applications.md,careers.nexora.example;apply;portal,Job applications
+How many open positions can a candidate apply for simultaneously?,job_applications.md,2;positions;simultaneously,Job applications
+What documents are mandatory when submitting an application?,job_applications.md,cv;resume;portfolio,Job applications
+Is a cover letter required for job applications?,job_applications.md,cover letter;recommended;motivation,Job applications
+Within how many working days is an application status reviewed?,job_applications.md,10;working days;review,Job applications
+How can an applicant check the status of their application?,job_applications.md,status;tracking;recruitment@nexora.example,Job applications
+Where should design and software engineering candidates submit portfolios?,job_applications.md,github;portfolio;links,Job applications
+Who should an applicant contact for disability interview accommodations?,job_applications.md,accessibility@nexora.example;accommodations;disabilit,Job applications
+What documents must a new hire upload before their first day?,onboarding.md,passport;cnic;contract;nda,Onboarding
+What time should new employees report on their first day?,onboarding.md,9:00;first day;reception,Onboarding
+What equipment and computing assets does IT provide on day one?,onboarding.md,laptop;badge;slack;email,Onboarding
+What is the role of a departmental buddy during onboarding?,onboarding.md,buddy;department;questions,Onboarding
+What training modules must be completed during the first week?,onboarding.md,training;gdpr;compliance;security,Onboarding
+How long is the employee probation period at Nexora?,onboarding.md,3;month;probation,Onboarding
+When do probation performance reviews take place?,onboarding.md,probation;month;review,Onboarding
+What benefits become unlocked upon probation confirmation?,onboarding.md,confirmation;remote;leave,Onboarding
+What is the capital city of France?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+How many kilometers is the Moon from the Earth?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+Who won the FIFA World Cup in 1998?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+Can you write me a recipe for chocolate chip cookies?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+What is the stock price of Tesla today?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+On which day of the month are salaries paid?,benefits_payroll.md,28th;salar,Benefits & payroll
+What is the annual hospitalization coverage limit under health insurance?,benefits_payroll.md,"50,000";hospitalization,Benefits & payroll
+How much is the annual professional development budget?,benefits_payroll.md,"1,500";development,Benefits & payroll
+How much is the monthly gym reimbursement?,benefits_payroll.md,60;gym,Benefits & payroll
+What range does the annual performance bonus fall in?,benefits_payroll.md,5%;25%;bonus,Benefits & payroll

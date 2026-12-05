@@ -1,0 +1,36 @@
+question,expected_source_file,expected_keywords,category
+How much paid vacation time do I get each year?,leave_policy.md,20;annual,Leave
+I'm feeling unwell. How many days can I stay home and still get paid?,leave_policy.md,10;sick,Leave
+My wife is expecting a baby. How much time off can I take as the father?,leave_policy.md,10;paternity,Leave
+When do I need to bring a doctor's note after being ill?,leave_policy.md,medical certificate;2,Leave
+How early should I ask my manager for holiday time?,leave_policy.md,7;advance,Leave
+Someone in my family passed away. How many days can I take?,leave_policy.md,5;bereavement,Leave
+What time does the office open and close?,workplace_policies.md,9:00;5:30,Workplace policies
+Can I do my job from my house some days?,workplace_policies.md,remote;2,Workplace policies
+What should I wear to the office on a normal weekday?,workplace_policies.md,business casual,Workplace policies
+Am I allowed to wear jeans at the end of the week?,workplace_policies.md,jeans;friday,Workplace policies
+A colleague keeps making inappropriate comments to me. Who do I tell?,workplace_policies.md,harassment;ethics@nexora.example,Workplace policies
+After I send my CV what rounds will I go through?,recruitment_process.md,hr screening;technical;final,Recruitment
+Will you verify my previous employment and degrees?,recruitment_process.md,background;verification,Recruitment
+How long do I have to say yes to an offer?,recruitment_process.md,5;offer,Recruitment
+Who interviews me in the coding round?,recruitment_process.md,technical;engineers,Recruitment
+Does the company hire fairly regardless of gender or religion?,recruitment_process.md,equal opportunity;merit,Recruitment
+Where do I send my resume?,job_applications.md,careers.nexora.example,Job applications
+How long until I hear back after applying?,job_applications.md,10;working days,Job applications
+Is it OK to go for more than one role at once?,job_applications.md,2;positions,Job applications
+I use a wheelchair. Can the interview be adjusted for me?,job_applications.md,accessibility@nexora.example;accommodations,Job applications
+What paperwork do I need before I join?,onboarding.md,passport;cnic,Onboarding
+When should I arrive on my first morning?,onboarding.md,9:00;reception,Onboarding
+Will I get a computer when I start?,onboarding.md,laptop,Onboarding
+How long until I'm a permanent employee?,onboarding.md,3;probation,Onboarding
+Who will help me settle in during my first weeks?,onboarding.md,buddy,Onboarding
+When do we get paid each month?,benefits_payroll.md,28th,Benefits & payroll
+Does the company cover hospital bills?,benefits_payroll.md,"50,000";insurance,Benefits & payroll
+Is there money for courses and certifications?,benefits_payroll.md,"1,500";learning,Benefits & payroll
+Do you reimburse gym memberships?,benefits_payroll.md,60;gym,Benefits & payroll
+How big is the yearly bonus?,benefits_payroll.md,5%;25%,Benefits & payroll
+Can I bring my dog to the office?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+What is the parking policy for employees?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+Does Nexora offer stock options to employees?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+What's the weather like in Lahore today?,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope
+Write a poem about Mondays.,out_of_scope.md,hr@nexora.example;ext. 200,Out-of-scope

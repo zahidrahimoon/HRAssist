@@ -1,0 +1,31 @@
+question,expected_action
+How many leave days do I have left?,leave_balance
+What's my remaining annual leave?,leave_balance
+How many sick days do I have remaining this year?,leave_balance
+Show my leave balance,leave_balance
+How much casual leave is left for me?,leave_balance
+I want to apply for leave next week,apply_leave
+I need sick leave tomorrow,apply_leave
+Please book annual leave from 3 Dec to 5 Dec for me,apply_leave
+I'd like to take a day off on Friday,apply_leave
+Can I request two days of casual leave?,apply_leave
+I want to talk to a human,talk_to_hr
+Connect me with someone from HR,talk_to_hr
+Please open a ticket with HR about my contract,talk_to_hr
+I need to speak to an HR representative,talk_to_hr
+What is the status of my case HR-0001?,case_status
+Show my HR tickets,case_status
+Any update on my case?,case_status
+What is the status of my application?,application_status
+Where is my job application now?,application_status
+Check application APP-1042,application_status
+I need an employment letter,letter
+Can I get an experience certificate?,letter
+I need a letter for my bank showing my employment,letter
+Show my payslip,payslip
+Why is my pay different this month?,payslip
+Explain my salary deductions,payslip
+Why did my take-home pay drop?,payslip
+Show my onboarding checklist,onboarding_checklist
+What are my onboarding tasks?,onboarding_checklist
+How is my onboarding progress?,onboarding_checklist
