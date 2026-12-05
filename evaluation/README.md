@@ -44,6 +44,10 @@ python scripts/heldout2_analysis.py           # retrieval analysis (no language 
 python evaluate.py --retriever dense_lex --dataset evaluation/heldout2_questions.csv --run-label run1
 ```
 
+The reported results on held-out set 2 come from the version tagged `e2-evaluated`. The greeting rule in
+`app/intents.py` was changed after the test, so a run of the current code is a post-hoc run:
+`scripts/heldout2_posthoc.py` compares one (run label `posthoc_greeting`) with the test run.
+
 ## Limits
 
 The held-out questions were written by AI agents of the same model family as the answering model, not

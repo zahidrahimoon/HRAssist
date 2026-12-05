@@ -160,7 +160,7 @@ existed ([plan](evaluation/E2_PLAN.md)), and questions, plan and code were froze
 
 | Question asked of the system | Result on held-out set 2 |
 |---|---|
-| Does a passage that holds the answer reach the model? Dense retrieval vs. three-way rank fusion (120 questions, top 4) | **87.5%** [80.4, 92.3] vs. **74.2%** [65.7, 81.2]; exact McNemar p = 0.007 |
+| Does a passage that holds the answer reach the model? Dense retrieval vs. three-way rank fusion at its default constant of 60 (120 questions, top 4) | **87.5%** [80.4, 92.3] vs. **74.2%** [65.7, 81.2]; exact McNemar p = 0.007 |
 | Same, final retriever (dense + BM25's best passage) | 90.8% [84.3, 94.8] |
 | End-to-end answer accuracy, final configuration | **81.9%** [74.9, 87.4]; 81.2% to 83.3% over three runs |
 | Same, first design (rank fusion) | 70.8% [62.9, 77.6] |
@@ -168,17 +168,28 @@ existed ([plan](evaluation/E2_PLAN.md)), and questions, plan and code were froze
 | With an answer passage in its context, did the model answer? | Always: 488 of 488 calls over five runs, 487 scored correct |
 | Without one, did it hand the question to HR? | 40 of 62 calls (64.5%) |
 | Scripted check of the six main user tasks, two wordings each | 12/12 passed |
-| Automated tests | 63/63 passed |
+| Automated tests | 64/64 passed |
 
 What the test located:
 
-- **Rank fusion cost recall.** Fusing BM25 with the dense ranking alone did no better than the
-  three-way fusion (74.2%), while a score-based combination matched dense retrieval (85.8%).
+- **Rank fusion at its default constant cost recall.** A grid run afterwards on the same
+  questions points at the constant and not at fusion: with a constant of 1 the same three-way
+  fusion reached 86.7% (104/120), against 74.2% at 60 and 87.5% for dense retrieval. That
+  finding is post-hoc. A test of it on new questions was specified before those questions
+  existed: [`evaluation/E3_PLAN.md`](evaluation/E3_PLAN.md).
 - **The model was not the weak point.** Every error on an answerable question arose before the
   model: in retrieval, or in the rule-based router and the greeting rule (10 of 120 questions).
 - **At this corpus size retrieval is optional.** The policies are 2,623 words; sending all of
   them was 7.6 points more accurate than the best retriever. Retrieval starts to matter when the
   documents no longer fit the prompt or the budget.
+
+**Which version was tested.** Every number above was produced by the version tagged
+[`e2-evaluated`](../../tree/e2-evaluated), frozen before the test. One thing was changed
+afterwards: a message that greets and then asks ("Hi, what ID do you need before my start
+date?") used to receive only the welcome text and is now answered like any other question. A
+re-run of the same 144 questions with that change answered 124 (86.1%); the six questions that
+had been taken for greetings were handled correctly and nothing else changed. That re-run is a
+check of the fix, not a test result, because the fix was made with these questions in view.
 
 The first held-out set (48 questions) had shown the same retrieval difference, 88.9% against
 75.0%, on too few questions to test it. The task check shows that the tasks can be completed,
@@ -190,13 +201,15 @@ not how easy they are for people; a user study with the System Usability Scale i
 ## 🧪 Testing
 
 ```bash
-pytest -q                                   # 63 tests; no model calls, temporary database
+pytest -q                                   # 64 tests; no model calls, temporary database
 python scripts/task_check.py                # six user tasks end to end with Claude
 python evaluate.py --compare                # retrieval comparison → results/retrieval_comparison.md
 python evaluate.py                          # full pipeline with Claude answers
 python evaluate.py --offline                # full pipeline with the offline fallback
 python evaluate.py --dataset evaluation/heldout2_questions.csv --run-label run1
 python scripts/heldout2_analysis.py         # retrieval tests on held-out set 2 (no language model)
+python scripts/heldout2_posthoc.py          # compares a run made after the greeting fix with the test run
+python scripts/heldout2_followup.py         # post-hoc: cluster-level tests, RRF constant grid, wording of the sets
 python evaluate.py --retriever dense        # baseline | tfidf | bm25 | dense | dense_lex | hybrid
 python evaluate.py --router                 # action-router accuracy
 ```
