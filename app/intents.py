@@ -15,8 +15,12 @@ import re
 GREETING_KEYWORDS = [
     r"\bhi\b", r"\bhello\b", r"\bhey\b", r"\bgood morning\b",
     r"\bgood afternoon\b", r"\bgood evening\b", r"\bgreetings\b",
-    r"\bassalam\b", r"\bsalam\b", r"\bwho are you\b", r"\bwhat can you do\b"
+    r"\bassalam\b", r"\bsalam\b", r"\bwho are you\b", r"\bwhat can you do\b",
+    r"\bhow are you\b"
 ]
+# A message is a greeting only when at most this many words are left once the greeting is removed.
+# "Hi, what ID do you need from me before my start date?" opens politely and then asks a question.
+GREETING_MAX_OTHER_WORDS = 2
 
 LEAVE_KEYWORDS = [
     r"\bleave\b", r"\bvacation\b", r"\bholiday\b", r"\bsick\b",
@@ -93,9 +97,12 @@ def classify_intent(message: str) -> str:
     if best_score > 0:
         return best_intent
 
-    # Greeting only when no HR topic keyword matched
+    # Greeting only when no HR topic keyword matched and little else is said
+    rest, greeted = cleaned, False
     for pattern in GREETING_KEYWORDS:
-        if re.search(pattern, cleaned):
-            return "greeting"
+        rest, n = re.subn(pattern, " ", rest)
+        greeted = greeted or n > 0
+    if greeted and len(re.findall(r"[a-z0-9']+", rest)) <= GREETING_MAX_OTHER_WORDS:
+        return "greeting"
 
     return "out_of_scope"

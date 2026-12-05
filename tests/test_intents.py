@@ -29,3 +29,13 @@ def test_intent_classification():
 def test_topic_beats_short_greeting():
     assert classify_intent("hey, leave policy?") == "leave"
     assert classify_intent("hi") == "greeting"
+
+
+def test_greeting_followed_by_a_question_is_not_a_greeting():
+    # Found by the second held-out set: these received only the welcome message.
+    assert classify_intent("Hi, what ID do you need from me before my start date?") != "greeting"
+    assert classify_intent("Hi, how many leaves do I have left?") != "greeting"
+    assert classify_intent("Good morning, how do I claim medical expenses?") != "greeting"
+    # Still greetings: little is said besides the greeting.
+    for message in ("Hello there!", "hey, how are you?", "Assalam o alaikum", "what can you do?"):
+        assert classify_intent(message) == "greeting", message
