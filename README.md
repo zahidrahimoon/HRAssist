@@ -18,7 +18,8 @@ policies don't cover goes to a person in HR as a tracked case.
   <b><a href="#-configuration">Configuration</a></b> ·
   <b><a href="#-api">API</a></b> ·
   <b><a href="#-project-structure">Structure</a></b> ·
-  <b><a href="#-about">About</a></b>
+  <b><a href="#-about">About</a></b> ·
+  <b><a href="#-how-to-cite">Cite</a></b>
 </p>
 
 ---
@@ -153,19 +154,38 @@ and CLAUDE.md files. This cut the fixed input per call from 32,747 to 872 tokens
 
 Measured on the fictional Nexora policies with the question sets in `evaluation/`.
 
-| Measure | Result |
+The main test is **held-out set 2**: 144 questions (120 answerable, 24 out of scope) written by
+an agent that saw only the policy documents. Its analysis was written down before the questions
+existed ([plan](evaluation/E2_PLAN.md)), and questions, plan and code were frozen before any run.
+
+| Question asked of the system | Result on held-out set 2 |
 |---|---|
-| Answer passage reaches the model, reworded questions: dense retrieval vs. rank fusion | 96.7% vs. 60.0% |
-| Same, 48 held-out questions written independently and frozen before the run | 88.9% vs. 75.0% |
-| End-to-end answer accuracy, held-out set (frozen run) | 75.0% [61.2, 85.1] |
-| Answerable held-out questions the model declined that lacked the answer in its context | 4 of 4 |
+| Does a passage that holds the answer reach the model? Dense retrieval vs. three-way rank fusion (120 questions, top 4) | **87.5%** [80.4, 92.3] vs. **74.2%** [65.7, 81.2]; exact McNemar p = 0.007 |
+| Same, final retriever (dense + BM25's best passage) | 90.8% [84.3, 94.8] |
+| End-to-end answer accuracy, final configuration | **81.9%** [74.9, 87.4]; 81.2% to 83.3% over three runs |
+| Same, first design (rank fusion) | 70.8% [62.9, 77.6] |
+| Same, whole corpus in the prompt and no retrieval | 89.6% [83.5, 93.6], at 4.0 times the input tokens |
+| With an answer passage in its context, did the model answer? | Always: 488 of 488 calls over five runs, 487 scored correct |
+| Without one, did it hand the question to HR? | 40 of 62 calls (64.5%) |
 | Scripted check of the six main user tasks, two wordings each | 12/12 passed |
 | Automated tests | 63/63 passed |
 
-The task check shows that the tasks can be completed, not how easy they are for people. A user
-study with the System Usability Scale is prepared at `/survey` but has not been run yet.
+What the test located:
 
-![Retrieval comparison](docs/screenshots/retrieval_comparison.png)
+- **Rank fusion cost recall.** Fusing BM25 with the dense ranking alone did no better than the
+  three-way fusion (74.2%), while a score-based combination matched dense retrieval (85.8%).
+- **The model was not the weak point.** Every error on an answerable question arose before the
+  model: in retrieval, or in the rule-based router and the greeting rule (10 of 120 questions).
+- **At this corpus size retrieval is optional.** The policies are 2,623 words; sending all of
+  them was 7.6 points more accurate than the best retriever. Retrieval starts to matter when the
+  documents no longer fit the prompt or the budget.
+
+The first held-out set (48 questions) had shown the same retrieval difference, 88.9% against
+75.0%, on too few questions to test it. The task check shows that the tasks can be completed,
+not how easy they are for people; a user study with the System Usability Scale is prepared at
+`/survey` and has not been run.
+
+![Answer passage in the model's context on the two held-out sets](docs/screenshots/retrieval_heldout.png)
 
 ## 🧪 Testing
 
@@ -175,7 +195,8 @@ python scripts/task_check.py                # six user tasks end to end with Cla
 python evaluate.py --compare                # retrieval comparison → results/retrieval_comparison.md
 python evaluate.py                          # full pipeline with Claude answers
 python evaluate.py --offline                # full pipeline with the offline fallback
-python evaluate.py --dataset evaluation/heldout_questions.csv
+python evaluate.py --dataset evaluation/heldout2_questions.csv --run-label run1
+python scripts/heldout2_analysis.py         # retrieval tests on held-out set 2 (no language model)
 python evaluate.py --retriever dense        # baseline | tfidf | bm25 | dense | dense_lex | hybrid
 python evaluate.py --router                 # action-router accuracy
 ```
@@ -239,15 +260,40 @@ Settings are read from `.env` (copy `.env.example`).
 | `app/main.py` | REST API and page routes |
 | `static/` | Web app, employment-letter template, survey page |
 | `knowledge_base/` | Six policy documents and `jobs.json` (sample text, not real company policy) |
-| `evaluation/` | Question sets: standard (55), reworded (35), held-out (48), router |
+| `evaluation/` | Question sets with labels: standard (55), reworded (35), held-out 1 (48), held-out 2 (144), router; [`evaluation/README.md`](evaluation/README.md) documents them and [`E2_PLAN.md`](evaluation/E2_PLAN.md) is the analysis plan written before held-out 2 existed |
 | `results/` | Created when you run an evaluation (not stored in the repo) |
-| `scripts/` | Demo reset, task check, token measurement, demo recording |
+| `scripts/` | Demo reset, task check, token measurement, demo recording, question-set validation (`validate_questions.py`), held-out analysis (`heldout2_analysis.py`) |
 | `tests/` | Automated tests |
 
 ## 📄 About
 
-This repository holds the code for the paper *Does the Answer Reach the Model? Passage-Level
-Evaluation of a Grounded HR Chatbot*.
+This repository holds the code and the question sets for the paper *Does the Answer Reach the Model?
+Passage-Level Evaluation of a Grounded HR Chatbot*.
+
+## 🔖 How to cite
+
+If you use the code, the question sets or the results, please cite the paper. GitHub's
+**Cite this repository** button reads [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@unpublished{zahid2026hrassist,
+  author = {Zahid, Muhammad and Kaif, Muhammad and Fahad, Muhammad and {Maryam}},
+  title  = {Does the Answer Reach the Model? Passage-Level Evaluation of a Grounded {HR} Chatbot},
+  year   = {2026},
+  note   = {Department of Computer Science, Dawood University of Engineering \& Technology.
+            Code and question sets: \url{https://github.com/zahidrahimoon/HRAssist}}
+}
+```
+
+What can be reused on its own:
+
+- **282 labelled questions** in four sets (`evaluation/`), each with its source document and
+  keywords, 192 of them written by agents that saw only the policy documents.
+- **The measure**: whether a passage that contains the answer is among the passages the model
+  receives (AiC@k), and the cross-table of that against what the model did
+  (`scripts/heldout2_analysis.py`).
+- **The analysis plan** for the second held-out set, written before its questions existed
+  (`evaluation/E2_PLAN.md`), with the hashes of the frozen files.
 
 **Author:** Muhammad Zahid · **Co-authors:** Muhammad Kaif, Muhammad Fahad, Maryam<br>
 Department of Computer Science, Dawood University of Engineering & Technology.

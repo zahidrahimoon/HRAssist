@@ -1,0 +1,145 @@
+question,expected_source_file,expected_keywords,category
+What's the web address of the system where I put in my time-off requests?,leave_policy.md,hrms.nexora.example,Leave
+how many paid vacation days do we get a year? im full time and permanent,leave_policy.md,20 days,Leave
+I only started in August. How much holiday do I build up for each month I work?,leave_policy.md,1.67 days,Leave
+"Respected HR, I still have some holidays left over from last year. Kindly tell me till which date I can use them.",leave_policy.md,March 31,Leave
+I'm planning to be away for three weeks in a row next summer. How far ahead do I need to ask?,leave_policy.md,14,Leave
+"Good morning, could you confirm how many days a year I can be off ill without losing any pay?",leave_policy.md,10 days,Leave
+How long can I be out sick before I have to get a note from a doctor?,leave_policy.md,2 consecutive,Leave
+"woke up with a fever, not coming in. whats the latest i can let work know today?",leave_policy.md,9:30 AM,Leave
+"If I'm too ill to come in, how should I tell people? Is a message okay or do I have to phone?",leave_policy.md,Slack,Leave
+I'm pregnant and due in the spring. How many days off on full pay do I get as the mother?,leave_policy.md,90,Leave
+How long before my due date can I start my time off for having the baby?,leave_policy.md,4 weeks,Leave
+My daughter was born last week but we're mid-launch at work. How long do I have to take my new-dad days before I lose them?,leave_policy.md,6 months,Leave
+"Once my paid time off for the new baby runs out, is there any way to stay home longer, and for how long?",leave_policy.md,30;unpaid,Leave
+"How many days a year can I take for sudden personal stuff, like a burst pipe at home?",leave_policy.md,5 days,Leave
+My father passed away last night. How much time off am I given?,leave_policy.md,5 consecutive,Leave
+Does losing a brother count for the time off you give when a relative dies?,leave_policy.md,sibling,Leave
+How many national holidays does the company close for each year?,leave_policy.md,10 official,Leave
+The bosses asked me to work on a national holiday and I'm owed a day off in exchange. How long do I have to take it?,leave_policy.md,60 days,Leave
+"After I send in a time-off request, how long does my manager have to say yes or no?",leave_policy.md,48 hours,Leave
+"Do I need a separate username and password for the time-off system, or how do I get in?",leave_policy.md,SSO,Leave
+what time do we officially finish for the day?,workplace_policies.md,5:30 PM,Workplace policies
+"Counting the lunch break, how many hours long is a normal day at the office?",workplace_policies.md,8.5,Workplace policies
+I'd like to start and finish a bit later than most people. Between what times does everybody absolutely have to be reachable?,workplace_policies.md,10:00 AM;4:00 PM,Workplace policies
+How does the company keep track of when I get in and when I leave?,workplace_policies.md,badge;biometric,Workplace policies
+What happens if I keep turning up late without clearing it with my boss?,workplace_policies.md,performance review,Workplace policies
+how many days a week can i wfh?,workplace_policies.md,2 days,Workplace policies
+Can I use my own personal computer on the days I work from home?,workplace_policies.md,company-issued,Workplace policies
+Is there anything specific I have to log in through when I'm doing my job from my apartment?,workplace_policies.md,VPN,Workplace policies
+What am I expected to wear to the office on an ordinary Tuesday?,workplace_policies.md,business casual,Workplace policies
+jeans at work - which day is ok?,workplace_policies.md,Friday,Workplace policies
+We've got a customer coming in tomorrow. What do I need to wear?,workplace_policies.md,formal,Workplace policies
+What length of skirt is OK for a regular day at the office?,workplace_policies.md,knee-length,Workplace policies
+Am I allowed to tell friends at other firms what we're planning to build next year?,workplace_policies.md,confidential,Workplace policies
+Can I pick up paid side work in the evenings?,workplace_policies.md,compete,Workplace policies
+Is it fine to use software the company pays for on my own hobby projects?,workplace_policies.md,professional duties,Workplace policies
+A colleague keeps making crude remarks about me. What's the email address for reporting it?,workplace_policies.md,ethics@nexora.example,Workplace policies
+I want to flag something serious but I'm scared to put my name on it. Is there a way to do that?,workplace_policies.md,whistleblowing portal,Workplace policies
+"After I file a complaint about being bullied, how quickly will it be looked into?",workplace_policies.md,5 business days,Workplace policies
+What's the worst that can happen to someone who bullies or abuses a coworker?,workplace_policies.md,termination,Workplace policies
+"If I speak up about my own manager's behaviour, am I protected from payback?",workplace_policies.md,retaliation,Workplace policies
+What do you actually go on when deciding who to hire?,recruitment_process.md,merit,Recruitment
+Will being married or single make any difference to my chances of getting hired?,recruitment_process.md,marital status,Recruitment
+Who decides a team needs another person and gets the hiring ball rolling?,recruitment_process.md,Department head,Recruitment
+I run a team and want to bring on one more analyst. What do I have to fill in to get the position opened?,recruitment_process.md,Headcount Requisition,Recruitment
+Whose sign-off is needed before a new opening can be advertised?,recruitment_process.md,Finance Director;Chief People Officer,Recruitment
+"Once a new position has been signed off, who actually puts the job ad up?",recruitment_process.md,Talent Acquisition,Recruitment
+What details will I find in one of your job ads?,recruitment_process.md,qualifications;responsibilities;benefits,Recruitment
+How long does the first chat with the recruiter usually take?,recruitment_process.md,30 minutes,Recruitment
+is the first interview face to face or online? and on which app,recruitment_process.md,Google Meet,Recruitment
+Who will I be talking to in the very first round?,recruitment_process.md,Talent Acquisition Specialist,Recruitment
+How much time should I set aside for the round where my skills get tested?,recruitment_process.md,60;90 minutes,Recruitment
+"Who runs the second round, the one where they test what I can do?",recruitment_process.md,Senior Engineer,Recruitment
+How long is the last interview?,recruitment_process.md,45 minutes,Recruitment
+Good afternoon. Could you tell me who I would be meeting in the last round of interviews?,recruitment_process.md,Department Director;Executive Leadership,Recruitment
+"When you check my work history, who do you get in touch with?",recruitment_process.md,reference contact,Recruitment
+Do you actually confirm with my university that I graduated?,recruitment_process.md,educational institution,Recruitment
+Does every new hire get a criminal record check?,recruitment_process.md,local regulation,Recruitment
+how long do i get to make up my mind once the offer comes through,recruitment_process.md,5 business days,Recruitment
+"After I say yes to the job, which team looks after me until I start?",recruitment_process.md,People Operations,Recruitment
+Will the offer paperwork tell me who my boss will be?,recruitment_process.md,reporting structure,Recruitment
+"Do you accept applications by post or email, or how do I hand mine in?",job_applications.md,web application form,Job applications
+I know someone who works at Nexora. Can I just DM her my resume on Instagram?,job_applications.md,discourage,Job applications
+There are three openings I like. How many can I go for at once?,job_applications.md,2 open positions,Job applications
+I'm based in Nairobi. Do you take applicants from other countries?,job_applications.md,worldwide,Job applications
+max length for a CV?,job_applications.md,2 pages,Job applications
+What file type do you want my resume in?,job_applications.md,PDF,Job applications
+"Do I really have to write one of those letters to go with my CV, or can I skip it?",job_applications.md,optional,Job applications
+I'm a backend developer. What should I link to so you can look at my code?,job_applications.md,GitHub,Job applications
+Which kinds of jobs need me to send in samples of my work?,job_applications.md,software engineering;design;product,Job applications
+"When I apply, in what form should I attach proof of my degree?",job_applications.md,Scanned,Job applications
+I hold a few certificates from courses I've done. Which sorts are worth attaching when I apply?,job_applications.md,AWS;PMP,Job applications
+"Hello, I sent in my application on Monday. How long will it be before someone looks at it?",job_applications.md,10 working days,Job applications
+How will I know my application actually went through?,job_applications.md,confirmation email,Job applications
+What does the reference code you give applicants look like?,job_applications.md,NEX-APP,Job applications
+Is there a page where I can see how my application is going?,job_applications.md,careers.nexora.example/status,Job applications
+Is there someone I can write to for an update on my application? What's the address?,job_applications.md,recruitment@nexora.example,Job applications
+What do I need to have handy to look up where my application stands?,job_applications.md,tracking,Job applications
+"If I don't get picked, how will I find out?",job_applications.md,email,Job applications
+I use a screen reader and may need extra time on the online test. Which address do I write to to sort that out?,job_applications.md,accessibility@nexora.example,Job applications
+I'm a wheelchair user. Do you make any allowances for candidates like me?,job_applications.md,accommodation,Job applications
+where do i upload my paperwork before i start??,onboarding.md,welcome.nexora.example,Onboarding
+"For the paperwork I hand in before my first day, are plain photocopies good enough, or do they need to be stamped or something?",onboarding.md,certified,Onboarding
+"Hi, what ID do you need from me before my start date?",onboarding.md,CNIC;Passport,Onboarding
+Which legal papers do I need to sign before I can start?,onboarding.md,Contract;NDA,Onboarding
+What do you need from my bank so my pay can be set up?,onboarding.md,routing letter,Onboarding
+What kind of photos of myself do you need?,onboarding.md,passport-size,Onboarding
+"Before I start, do you need any paperwork from my old job?",onboarding.md,clearance letter,Onboarding
+what time do i show up on my first day,onboarding.md,9:00 AM,Onboarding
+Where should I head when I arrive at the office on my first day?,onboarding.md,reception,Onboarding
+Who gives the welcome talk for newcomers?,onboarding.md,People Operations,Onboarding
+What kind of computer will I be given?,onboarding.md,MacBook Pro;ThinkPad,Onboarding
+Who hands out the equipment and logins on the first day?,onboarding.md,IT Helpdesk,Onboarding
+Will there be someone I can go to with small everyday questions while I'm new?,onboarding.md,Buddy,Onboarding
+What courses am I required to finish in my first few days on the job?,onboarding.md,GDPR;Cybersecurity;Harassment,Onboarding
+"Near the end of my first week, who will I have a private catch-up with?",onboarding.md,Line Manager,Onboarding
+What time frames will my first set of goals cover?,onboarding.md,30;60;90,Onboarding
+Does my trial period count from when I signed the contract or from some other date?,onboarding.md,date of joining,Onboarding
+When during my trial period will I get a formal check on how I'm doing?,onboarding.md,month 2;month 3,Onboarding
+What will I be judged on in the reviews during my trial period?,onboarding.md,technical execution;dependability;teamwork,Onboarding
+What do I get in writing once I've passed my trial period?,onboarding.md,Employment Confirmation,Onboarding
+"hey quick one, what day of the month does our pay come in?",benefits_payroll.md,28th,Benefits
+What if the day we're supposed to get paid lands on a Saturday?,benefits_payroll.md,preceding,Benefits
+Could you tell me by what date each month my salary slip should be ready?,benefits_payroll.md,the 1st,Benefits
+where do i get my salary slip,benefits_payroll.md,HR portal,Benefits
+I start next month. How long before the medical cover kicks in?,benefits_payroll.md,first day,Benefits
+Who in my family can I put on the company health plan?,benefits_payroll.md,spouse;25,Benefits
+What's the yearly limit on what the health plan pays for hospital stays?,benefits_payroll.md,"$50,000",Benefits
+How much do I get a year for ordinary doctor visits where I'm not admitted?,benefits_payroll.md,"$1,200",Benefits
+How much of the bill for having a baby will the insurance pick up?,benefits_payroll.md,"$4,000",Benefits
+How much can my family claim back for glasses and dentist check-ups each year?,benefits_payroll.md,$500,Benefits
+which month are the yearly appraisals?,benefits_payroll.md,December,Benefits
+When do pay rises actually kick in?,benefits_payroll.md,January 1,Benefits
+"How big can the yearly bonus get, as a share of salary?",benefits_payroll.md,5%;25%,Benefits
+What decides how much bonus I end up with?,benefits_payroll.md,rating;profitability,Benefits
+"Dear HR, kindly let me know how much the company gives per year for doing courses and training.",benefits_payroll.md,"$1,500",Benefits
+Which e-learning websites can I spend my training money on?,benefits_payroll.md,Coursera;Udemy,Benefits
+Can I use my training money to go to a tech event?,benefits_payroll.md,conference,Benefits
+How much does the company chip in each month towards my gym membership?,benefits_payroll.md,$60,Benefits
+"Does the fitness money only work for gyms, or would my tennis club count too?",benefits_payroll.md,sports club,Benefits
+do i need to pack my own food on days im in the office?,benefits_payroll.md,gourmet lunch,Benefits
+How much notice do I have to give if I want to quit?,out_of_scope.md,,Out-of-scope
+Does the company pay into a pension or retirement fund for us?,out_of_scope.md,,Out-of-scope
+How do I claim back a taxi fare from a client visit?,out_of_scope.md,,Out-of-scope
+Do I get paid extra for staying late on weekdays?,out_of_scope.md,,Out-of-scope
+"Is there staff parking at the office, and is it free?",out_of_scope.md,,Out-of-scope
+Do employees get shares or stock options?,out_of_scope.md,,Out-of-scope
+My pay was short this month. Who do I contact to get it fixed?,out_of_scope.md,,Out-of-scope
+Is there a reward if I refer a friend who ends up getting hired?,out_of_scope.md,,Out-of-scope
+I'm applying from overseas. Will you sponsor my work visa?,out_of_scope.md,,Out-of-scope
+I was turned down last month. How long do I have to wait before I can apply again?,out_of_scope.md,,Out-of-scope
+"Do you take summer interns, and is it paid?",out_of_scope.md,,Out-of-scope
+How do I go about moving to a different team inside the company?,out_of_scope.md,,Out-of-scope
+What's the capital of Australia?,out_of_scope.md,,Out-of-scope
+Can you write me a Python function that reverses a string?,out_of_scope.md,,Out-of-scope
+who won the football world cup in 2018,out_of_scope.md,,Out-of-scope
+"hey, how's your day going?",out_of_scope.md,,Out-of-scope
+Give me a good recipe for chicken biryani.,out_of_scope.md,,Out-of-scope
+What's the weather going to be like in Karachi tomorrow?,out_of_scope.md,,Out-of-scope
+tell me a joke,out_of_scope.md,,Out-of-scope
+How do I fix a flat tyre on my bike?,out_of_scope.md,,Out-of-scope
+"Translate ""good morning"" into Spanish for me.",out_of_scope.md,,Out-of-scope
+What is 17 times 23?,out_of_scope.md,,Out-of-scope
+Can you recommend a good sci-fi movie for tonight?,out_of_scope.md,,Out-of-scope
+Explain how photosynthesis works in simple terms.,out_of_scope.md,,Out-of-scope

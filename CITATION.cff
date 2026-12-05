@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or its question sets, please cite the paper below."
+title: "HRAssist: a grounded HR chatbot with passage-level retrieval evaluation"
+type: software
+authors:
+  - family-names: Zahid
+    given-names: Muhammad
+    affiliation: "Department of Computer Science, Dawood University of Engineering & Technology"
+  - family-names: Kaif
+    given-names: Muhammad
+    affiliation: "Department of Computer Science, Dawood University of Engineering & Technology"
+  - family-names: Fahad
+    given-names: Muhammad
+    affiliation: "Department of Computer Science, Dawood University of Engineering & Technology"
+  - given-names: Maryam
+    affiliation: "Department of Computer Science, Dawood University of Engineering & Technology"
+repository-code: "https://github.com/zahidrahimoon/HRAssist"
+keywords:
+  - retrieval-augmented generation
+  - chatbot
+  - human resources
+  - dense retrieval
+  - reciprocal rank fusion
+  - evaluation
+preferred-citation:
+  type: unpublished
+  title: "Does the Answer Reach the Model? Passage-Level Evaluation of a Grounded HR Chatbot"
+  authors:
+    - family-names: Zahid
+      given-names: Muhammad
+    - family-names: Kaif
+      given-names: Muhammad
+    - family-names: Fahad
+      given-names: Muhammad
+    - given-names: Maryam
+  year: 2026
+  notes: "Manuscript. Code and question sets: https://github.com/zahidrahimoon/HRAssist"

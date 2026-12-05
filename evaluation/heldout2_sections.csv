@@ -1,0 +1,121 @@
+question,expected_source_file,section
+What's the web address of the system where I put in my time-off requests?,leave_policy.md,1
+how many paid vacation days do we get a year? im full time and permanent,leave_policy.md,2
+I only started in August. How much holiday do I build up for each month I work?,leave_policy.md,2
+"Respected HR, I still have some holidays left over from last year. Kindly tell me till which date I can use them.",leave_policy.md,2
+I'm planning to be away for three weeks in a row next summer. How far ahead do I need to ask?,leave_policy.md,2
+"Good morning, could you confirm how many days a year I can be off ill without losing any pay?",leave_policy.md,3
+How long can I be out sick before I have to get a note from a doctor?,leave_policy.md,3
+"woke up with a fever, not coming in. whats the latest i can let work know today?",leave_policy.md,3
+"If I'm too ill to come in, how should I tell people? Is a message okay or do I have to phone?",leave_policy.md,3
+I'm pregnant and due in the spring. How many days off on full pay do I get as the mother?,leave_policy.md,4
+How long before my due date can I start my time off for having the baby?,leave_policy.md,4
+My daughter was born last week but we're mid-launch at work. How long do I have to take my new-dad days before I lose them?,leave_policy.md,4
+"Once my paid time off for the new baby runs out, is there any way to stay home longer, and for how long?",leave_policy.md,4
+"How many days a year can I take for sudden personal stuff, like a burst pipe at home?",leave_policy.md,5
+My father passed away last night. How much time off am I given?,leave_policy.md,5
+Does losing a brother count for the time off you give when a relative dies?,leave_policy.md,5
+How many national holidays does the company close for each year?,leave_policy.md,6
+The bosses asked me to work on a national holiday and I'm owed a day off in exchange. How long do I have to take it?,leave_policy.md,6
+"After I send in a time-off request, how long does my manager have to say yes or no?",leave_policy.md,7
+"Do I need a separate username and password for the time-off system, or how do I get in?",leave_policy.md,7
+what time do we officially finish for the day?,workplace_policies.md,1
+"Counting the lunch break, how many hours long is a normal day at the office?",workplace_policies.md,1
+I'd like to start and finish a bit later than most people. Between what times does everybody absolutely have to be reachable?,workplace_policies.md,1
+How does the company keep track of when I get in and when I leave?,workplace_policies.md,1
+What happens if I keep turning up late without clearing it with my boss?,workplace_policies.md,1
+how many days a week can i wfh?,workplace_policies.md,2
+Can I use my own personal computer on the days I work from home?,workplace_policies.md,2
+Is there anything specific I have to log in through when I'm doing my job from my apartment?,workplace_policies.md,2
+What am I expected to wear to the office on an ordinary Tuesday?,workplace_policies.md,3
+jeans at work - which day is ok?,workplace_policies.md,3
+We've got a customer coming in tomorrow. What do I need to wear?,workplace_policies.md,3
+What length of skirt is OK for a regular day at the office?,workplace_policies.md,3
+Am I allowed to tell friends at other firms what we're planning to build next year?,workplace_policies.md,4
+Can I pick up paid side work in the evenings?,workplace_policies.md,4
+Is it fine to use software the company pays for on my own hobby projects?,workplace_policies.md,4
+A colleague keeps making crude remarks about me. What's the email address for reporting it?,workplace_policies.md,5
+I want to flag something serious but I'm scared to put my name on it. Is there a way to do that?,workplace_policies.md,5
+"After I file a complaint about being bullied, how quickly will it be looked into?",workplace_policies.md,5
+What's the worst that can happen to someone who bullies or abuses a coworker?,workplace_policies.md,5
+"If I speak up about my own manager's behaviour, am I protected from payback?",workplace_policies.md,5
+What do you actually go on when deciding who to hire?,recruitment_process.md,1
+Will being married or single make any difference to my chances of getting hired?,recruitment_process.md,1
+Who decides a team needs another person and gets the hiring ball rolling?,recruitment_process.md,2
+I run a team and want to bring on one more analyst. What do I have to fill in to get the position opened?,recruitment_process.md,2
+Whose sign-off is needed before a new opening can be advertised?,recruitment_process.md,2
+"Once a new position has been signed off, who actually puts the job ad up?",recruitment_process.md,2
+What details will I find in one of your job ads?,recruitment_process.md,2
+How long does the first chat with the recruiter usually take?,recruitment_process.md,3
+is the first interview face to face or online? and on which app,recruitment_process.md,3
+Who will I be talking to in the very first round?,recruitment_process.md,3
+How much time should I set aside for the round where my skills get tested?,recruitment_process.md,3
+"Who runs the second round, the one where they test what I can do?",recruitment_process.md,3
+How long is the last interview?,recruitment_process.md,3
+Good afternoon. Could you tell me who I would be meeting in the last round of interviews?,recruitment_process.md,3
+"When you check my work history, who do you get in touch with?",recruitment_process.md,4
+Do you actually confirm with my university that I graduated?,recruitment_process.md,4
+Does every new hire get a criminal record check?,recruitment_process.md,4
+how long do i get to make up my mind once the offer comes through,recruitment_process.md,5
+"After I say yes to the job, which team looks after me until I start?",recruitment_process.md,5
+Will the offer paperwork tell me who my boss will be?,recruitment_process.md,5
+"Do you accept applications by post or email, or how do I hand mine in?",job_applications.md,1
+I know someone who works at Nexora. Can I just DM her my resume on Instagram?,job_applications.md,1
+There are three openings I like. How many can I go for at once?,job_applications.md,1
+I'm based in Nairobi. Do you take applicants from other countries?,job_applications.md,1
+max length for a CV?,job_applications.md,2
+What file type do you want my resume in?,job_applications.md,2
+"Do I really have to write one of those letters to go with my CV, or can I skip it?",job_applications.md,2
+I'm a backend developer. What should I link to so you can look at my code?,job_applications.md,2
+Which kinds of jobs need me to send in samples of my work?,job_applications.md,2
+"When I apply, in what form should I attach proof of my degree?",job_applications.md,2
+I hold a few certificates from courses I've done. Which sorts are worth attaching when I apply?,job_applications.md,2
+"Hello, I sent in my application on Monday. How long will it be before someone looks at it?",job_applications.md,3
+How will I know my application actually went through?,job_applications.md,3
+What does the reference code you give applicants look like?,job_applications.md,3
+Is there a page where I can see how my application is going?,job_applications.md,3
+Is there someone I can write to for an update on my application? What's the address?,job_applications.md,3
+What do I need to have handy to look up where my application stands?,job_applications.md,3
+"If I don't get picked, how will I find out?",job_applications.md,3
+I use a screen reader and may need extra time on the online test. Which address do I write to to sort that out?,job_applications.md,4
+I'm a wheelchair user. Do you make any allowances for candidates like me?,job_applications.md,4
+where do i upload my paperwork before i start??,onboarding.md,2
+"For the paperwork I hand in before my first day, are plain photocopies good enough, or do they need to be stamped or something?",onboarding.md,2
+"Hi, what ID do you need from me before my start date?",onboarding.md,2
+Which legal papers do I need to sign before I can start?,onboarding.md,2
+What do you need from my bank so my pay can be set up?,onboarding.md,2
+What kind of photos of myself do you need?,onboarding.md,2
+"Before I start, do you need any paperwork from my old job?",onboarding.md,2
+what time do i show up on my first day,onboarding.md,3
+Where should I head when I arrive at the office on my first day?,onboarding.md,3
+Who gives the welcome talk for newcomers?,onboarding.md,3
+What kind of computer will I be given?,onboarding.md,3
+Who hands out the equipment and logins on the first day?,onboarding.md,3
+Will there be someone I can go to with small everyday questions while I'm new?,onboarding.md,3
+What courses am I required to finish in my first few days on the job?,onboarding.md,4
+"Near the end of my first week, who will I have a private catch-up with?",onboarding.md,4
+What time frames will my first set of goals cover?,onboarding.md,4
+Does my trial period count from when I signed the contract or from some other date?,onboarding.md,5
+When during my trial period will I get a formal check on how I'm doing?,onboarding.md,5
+What will I be judged on in the reviews during my trial period?,onboarding.md,5
+What do I get in writing once I've passed my trial period?,onboarding.md,5
+"hey quick one, what day of the month does our pay come in?",benefits_payroll.md,1
+What if the day we're supposed to get paid lands on a Saturday?,benefits_payroll.md,1
+Could you tell me by what date each month my salary slip should be ready?,benefits_payroll.md,1
+where do i get my salary slip,benefits_payroll.md,1
+I start next month. How long before the medical cover kicks in?,benefits_payroll.md,2
+Who in my family can I put on the company health plan?,benefits_payroll.md,2
+What's the yearly limit on what the health plan pays for hospital stays?,benefits_payroll.md,2
+How much do I get a year for ordinary doctor visits where I'm not admitted?,benefits_payroll.md,2
+How much of the bill for having a baby will the insurance pick up?,benefits_payroll.md,2
+How much can my family claim back for glasses and dentist check-ups each year?,benefits_payroll.md,2
+which month are the yearly appraisals?,benefits_payroll.md,3
+When do pay rises actually kick in?,benefits_payroll.md,3
+"How big can the yearly bonus get, as a share of salary?",benefits_payroll.md,3
+What decides how much bonus I end up with?,benefits_payroll.md,3
+"Dear HR, kindly let me know how much the company gives per year for doing courses and training.",benefits_payroll.md,4
+Which e-learning websites can I spend my training money on?,benefits_payroll.md,4
+Can I use my training money to go to a tech event?,benefits_payroll.md,4
+How much does the company chip in each month towards my gym membership?,benefits_payroll.md,5
+"Does the fitness money only work for gyms, or would my tennis club count too?",benefits_payroll.md,5
+do i need to pack my own food on days im in the office?,benefits_payroll.md,5

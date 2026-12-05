@@ -12,8 +12,10 @@ Every run calls the same pipeline the web app uses (app/pipeline.py).
 """
 import argparse
 import csv
+import hashlib
 import json
 import os
+import subprocess
 
 # Benchmarks use only the fixed policy documents, never answers HR added in the console.
 os.environ["INCLUDE_HR_ANSWERS"] = "0"
@@ -25,13 +27,22 @@ import numpy as np
 
 from app.config import (
     EMBEDDING_MODEL, EMBEDDING_PROVIDER, EVALUATION_DIR, MIN_SCORE, MIN_SEMANTIC_SCORE, RESULTS_DIR,
-    RETRIEVER_MODE, TOP_K, CLAUDE_EFFORT,
+    RETRIEVER_MODE, TOP_K, CLAUDE_EFFORT, CLAUDE_TIMEOUT_S,
 )
 from app.llm import llm_available, llm_label
 from app.pipeline import answer_question
 from app.retriever import get_retriever
 
 OOS = "Out-of-scope"
+
+
+def _git(*args: str) -> str:
+    """Output of a git command in this repository, or "" when git is unavailable."""
+    try:
+        return subprocess.run(["git", *args], capture_output=True, text=True, timeout=10,
+                              cwd=Path(__file__).resolve().parent).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return ""
 DATASETS = {
     "standard": EVALUATION_DIR / "test_questions.csv",
     "paraphrase": EVALUATION_DIR / "paraphrase_questions.csv",
@@ -51,6 +62,8 @@ def parse_args():
                         help="Action-router accuracy: labelled personal requests + all policy questions")
     parser.add_argument("--delay", type=float, default=0.0,
                         help="Seconds to wait between model calls")
+    parser.add_argument("--run-label", default="",
+                        help="Suffix for the result files (e.g. run2), so a repeated run does not overwrite the first")
     return parser.parse_args()
 
 
@@ -82,11 +95,11 @@ def pct(part: float, whole: float) -> float:
 # ---------------------------------------------------------------------------------------------
 # Full pipeline evaluation
 # ---------------------------------------------------------------------------------------------
-def evaluate(dataset_path: Path, mode: str, offline: bool, delay: float) -> None:
+def evaluate(dataset_path: Path, mode: str, offline: bool, delay: float, run_label: str = "") -> None:
     dataset = load_dataset(dataset_path)
     online = not offline and llm_available()
     answer_label = llm_label() if online else "Offline fallback"
-    tag = f"{dataset_path.stem}_{mode}_{'online' if online else 'offline'}"
+    tag = f"{dataset_path.stem}_{mode}_{'online' if online else 'offline'}" + (f"_{run_label}" if run_label else "")
 
     print(f"\nHRAssist evaluation: {len(dataset)} questions | retriever={mode} | answers={answer_label}\n")
 
@@ -123,6 +136,11 @@ def evaluate(dataset_path: Path, mode: str, offline: bool, delay: float) -> None
             "output_tokens": (res.usage or {}).get("output_tokens", ""),
             "model": (res.usage or {}).get("model", ""),
             "grounding_verified": "" if not res.grounding or not res.used_llm else res.grounding["verified"],
+            # How the pipeline handled the question: needed to tell router take-overs, greetings and
+            # sensitive-topic messages apart from retrieval outcomes.
+            "intent": res.intent, "action": res.action or "", "sensitive": res.sensitive or "",
+            # The passages given to the model, in prompt order, so every "answer in context" label can be audited.
+            "context": " || ".join(f"{c['source']}#{c['heading']}" for c in res.chunks),
             "answer": res.answer,
         })
         print(f"[{idx:02d}/{len(dataset)}] {'✓' if correct else '✗'} {item['category']:<20} "
@@ -203,6 +221,10 @@ def evaluate(dataset_path: Path, mode: str, offline: bool, delay: float) -> None
         "metrics": metrics,
         "tokens": tokens,
         "embeddings": f"{EMBEDDING_PROVIDER}:{EMBEDDING_MODEL}",
+        # Provenance: which questions, which code, which call settings produced these numbers.
+        "run_label": run_label, "dataset_sha256": hashlib.sha256(dataset_path.read_bytes()).hexdigest(),
+        "code_commit": _git("rev-parse", "HEAD"), "code_dirty": bool(_git("status", "--porcelain", "--", "app", "evaluate.py")),
+        "claude_timeout_s": CLAUDE_TIMEOUT_S,
         "categories": {cat: {"n": c["n"], "retrieval_pct": pct(c["ret"], c["n"]), "answer_pct": pct(c["ans"], c["n"])}
                        for cat, c in categories.items()},
     }
@@ -327,4 +349,4 @@ if __name__ == "__main__":
     elif args.compare:
         compare()
     else:
-        evaluate(args.dataset, args.retriever, args.offline, args.delay)
+        evaluate(args.dataset, args.retriever, args.offline, args.delay, args.run_label)
