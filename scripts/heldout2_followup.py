@@ -119,7 +119,12 @@ def main():
 
     # ---------------------------------------------------------------- section-level label: what could change
     could = [r for r in h2 if r["_gold"] - r["_gold_sec"]]       # a keyword-bearing passage outside the intended section
-    modes = list(fz.MODES) + ["rrf2", "rrf3_dense2"]             # the convex combination is filled by the frozen main() only
+    dev = [r for s in fz.DEV for r in recs[s]]                   # the convex combination's weight, by the frozen script's rule
+    dev_cc = {a: sum(fz.cc_hits(r, a, ret.chunks)[0] for r in dev) for a in fz.ALPHAS}
+    alpha = sorted((a for a in fz.ALPHAS if dev_cc[a] == max(dev_cc.values())), key=lambda a: (abs(a - 0.5), a))[0]
+    for r in h2:
+        fz.fill(r, "cc", fz.cc_order(r, alpha), ret.chunks)
+    modes = list(fz.MODES) + list(fz.EXPLORATORY)                # the nine retrievers of the paper's Table I
     out["section_label"] = {"questions_with_a_second_keyword_passage": len(could), "retrievers": len(modes),
                             "pairs_that_could_differ": len(could) * len(modes),
                             "pairs_that_differ": sum(r["hit"][m] != r["hit_sec"][m] for r in could for m in modes)}

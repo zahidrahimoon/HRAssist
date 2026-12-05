@@ -1,0 +1,121 @@
+question,expected_source_file,section
+"Hi, could you tell me the web address of the system I'm supposed to use to book time off?",leave_policy.md,1
+how many paid vacation days do i get per yr,leave_policy.md,2
+I only joined in the autumn. How much holiday do I build up for each month I work?,leave_policy.md,2
+"If I roll leftover holiday into next year, what's the last date I can use it by?",leave_policy.md,2
+Planning to be away for two full weeks in one go - how far ahead do I have to ask?,leave_policy.md,2
+"Paid days off for being ill, per year?",leave_policy.md,3
+How many days can I be off ill before I need a doctor's note?,leave_policy.md,3
+woke up with a fever. whats the latest i can tell work im not coming in today?,leave_policy.md,3
+How long is the paid time off for a new mum?,leave_policy.md,4
+"I'm pregnant and would like to stop working a little before my due date. How early can my time off begin, please?",leave_policy.md,4
+my wife just had our baby - by when do i need to use my days off as the dad?,leave_policy.md,4
+"Once my paid time off for the new baby runs out, how much more could I ask for without pay?",leave_policy.md,4
+How many days a year can I take off at short notice when something unexpected comes up at home?,leave_policy.md,5
+My father passed away last night. How much paid time off am I given?,leave_policy.md,5
+Which relatives does the paid time off after a death in the family cover?,leave_policy.md,5
+"If the higher-ups ask me to come in on a national holiday, what do I get in return?",leave_policy.md,6
+"got a day off in lieu for working a holiday, how long before it expires?",leave_policy.md,6
+"Do I need a separate username and password for the time-off system, or how do I log in?",leave_policy.md,7
+"When I book time off, what do I have to say about how I can be reached while I'm away?",leave_policy.md,7
+How fast does my boss have to answer a time-off request?,leave_policy.md,7
+what are the normal office hours?,workplace_policies.md,1
+When do people usually stop for lunch?,workplace_policies.md,1
+I like to start early and finish early. During which part of the day does everybody have to be around?,workplace_policies.md,1
+How do I clock in and out?,workplace_policies.md,1
+what happens if i keep showing up late without clearing it with my boss,workplace_policies.md,1
+wfh - whats the most i'm allowed in any one week?,workplace_policies.md,2
+Who do I need to clear my home-working days with?,workplace_policies.md,2
+What do I have to connect through to reach work systems from my kitchen table?,workplace_policies.md,2
+How smart do my clothes need to be on a normal midweek day in the office?,workplace_policies.md,3
+How long does a skirt have to be for the office?,workplace_policies.md,3
+which day are jeans ok?,workplace_policies.md,3
+"Good morning, I have customers coming in for a meeting next week. What should I be wearing for that?",workplace_policies.md,3
+What kind of company information am I not allowed to share with outsiders?,workplace_policies.md,4
+What kind of side work outside the company is off limits?,workplace_policies.md,4
+what am i allowed to use the work laptop and software for?,workplace_policies.md,4
+I'm gay - does the company's promise of a respectful workplace for everyone explicitly cover that?,workplace_policies.md,5
+What's the worst that can happen to someone who picks on a colleague?,workplace_policies.md,5
+"Could you give me the email address for reporting a colleague's behaviour in private, please?",workplace_policies.md,5
+How quickly will a complaint about a colleague be looked into?,workplace_policies.md,5
+What protects me if I report my own boss for the way he treats people?,workplace_policies.md,5
+Would it make any difference to my chances of getting hired whether I'm married or single?,recruitment_process.md,1
+Who decides a team is short of people and kicks off the request for a new hire?,recruitment_process.md,2
+My team needs another pair of hands. What's the name of the paperwork that has to be filed to get a new position opened?,recruitment_process.md,2
+Whose sign-off is needed before a vacancy can be advertised?,recruitment_process.md,2
+What will a job ad always tell me about the role?,recruitment_process.md,2
+How many interview rounds are there in total?,recruitment_process.md,3
+how long is the first call with the recruiter?,recruitment_process.md,3
+Which video-call tool is used for the first interview?,recruitment_process.md,3
+"How much time should I block out for the second round, where my skills get tested?",recruitment_process.md,3
+Who runs the second-round skills interview?,recruitment_process.md,3
+Length of the last interview?,recruitment_process.md,3
+Who will be interviewing me in the last round?,recruitment_process.md,3
+At what point in the hiring process do you run the checks on my past?,recruitment_process.md,4
+Who do you contact to confirm where I've worked before?,recruitment_process.md,4
+Who do you check my degree with?,recruitment_process.md,4
+what sort of trouble in my past do u screen for before hiring?,recruitment_process.md,4
+"If I'm successful, could you tell me in what form the job offer will reach me?",recruitment_process.md,5
+What does the written offer spell out?,recruitment_process.md,5
+how long do i get to think a job offer over before i have to sign?,recruitment_process.md,5
+"Once I've said yes to the offer, which team takes over from the recruiters?",recruitment_process.md,5
+Which countries can people apply from?,job_applications.md,1
+How do I actually send in my application?,job_applications.md,1
+whats the company's take on me dm'ing my cv to someone who works there?,job_applications.md,1
+How many openings can I go for at the same time?,job_applications.md,1
+my cv is pretty long - whats the most pages you'll take?,job_applications.md,2
+Which file type should my CV be in?,job_applications.md,2
+Do I have to send a letter along with my CV?,job_applications.md,2
+What should the letter that goes with my CV talk about?,job_applications.md,2
+I'm a developer. Where should my code be so you can take a look at it?,job_applications.md,2
+"As a designer, which sites can I link to so you can see my work?",job_applications.md,2
+"When applying, should I post you my original degree certificate, or what do you need?",job_applications.md,2
+how long till someone actually looks at my application,job_applications.md,3
+Which team takes the first look at applications?,job_applications.md,3
+how will i know my application went through ok?,job_applications.md,3
+What does the code I'm given for my application look like?,job_applications.md,3
+Where online can I see how my application is getting on?,job_applications.md,3
+"Is there an email address I could write to for an update on my application, please?",job_applications.md,3
+"Will I hear back if I don't make the cut, and how?",job_applications.md,3
+I use a wheelchair and need extra time in tests. Will you make allowances for that in the interviews?,job_applications.md,4
+What's the email for asking about disability-related arrangements for my interview?,job_applications.md,4
+"Hello! Where should I upload my paperwork before I start, please?",onboarding.md,2
+What sort of copies of my papers do you want before I start - are plain photocopies fine?,onboarding.md,2
+What ID do you need from me before I join?,onboarding.md,2
+Which signed papers are on the list of things I have to upload before my first day?,onboarding.md,2
+what do u need from my bank so my pay can be set up,onboarding.md,2
+what kind of photos of myself do i need to hand in before i start,onboarding.md,2
+What paperwork from my last job do I need to hand in before I join?,onboarding.md,2
+Where exactly do I go when I arrive on my first morning?,onboarding.md,3
+I'm joining remotely. Where do I show up online on day one?,onboarding.md,3
+Who runs the welcome talk for newcomers on the first day?,onboarding.md,3
+who hands out the computer and logins on day 1?,onboarding.md,3
+What make of laptop will I get?,onboarding.md,3
+Who's going to show me the ropes and answer my everyday questions at the start?,onboarding.md,3
+Which compulsory online courses do I have to get through in my first week?,onboarding.md,4
+Who do I sit down with at the end of week one to agree my targets?,onboarding.md,4
+What time frames are my first set of goals mapped out for?,onboarding.md,4
+From which date does my trial period start counting?,onboarding.md,5
+At what points during my trial period will I be formally reviewed?,onboarding.md,5
+What will I be judged on in the trial-period reviews?,onboarding.md,5
+what do i get from hr once ive passed my trial period?,onboarding.md,5
+what day of the month do we get paid?,benefits_payroll.md,1
+What happens if payday lands on a Saturday or Sunday?,benefits_payroll.md,1
+Could you tell me where I can download my monthly salary slip?,benefits_payroll.md,1
+By what date should each month's salary slip be ready for me?,benefits_payroll.md,1
+Up to what age are my kids covered by the company medical plan?,benefits_payroll.md,2
+how soon after joining does my medical cover kick in?,benefits_payroll.md,2
+What's the yearly cap on hospital stays under the company medical plan?,benefits_payroll.md,2
+How much do I get per year for ordinary doctor visits where I'm not admitted?,benefits_payroll.md,2
+How much of the cost of having a baby does the medical plan pay for?,benefits_payroll.md,2
+how much can we claim back per yr for the dentist and glasses?,benefits_payroll.md,2
+Is the yearly limit for dentist and glasses costs per person or shared by the whole household?,benefits_payroll.md,2
+In which month are the yearly staff appraisals done?,benefits_payroll.md,3
+When do pay rises kick in?,benefits_payroll.md,3
+"How big can the yearly bonus get, as a share of pay?",benefits_payroll.md,3
+My bonus came out smaller than I hoped. What goes into working out the amount?,benefits_payroll.md,3
+How much money do I get each year to spend on courses and training?,benefits_payroll.md,4
+Which online course sites are named as examples of what the training money can pay for?,benefits_payroll.md,4
+Do I need anyone's go-ahead before I spend my training money?,benefits_payroll.md,4
+how much do we get towards a fitness membership each month,benefits_payroll.md,5
+What food and drink does the company lay on in the office?,benefits_payroll.md,5
